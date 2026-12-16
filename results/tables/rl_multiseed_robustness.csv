@@ -1,0 +1,3 @@
+Algorithm,Training Seeds,Mean Success Rate,Mean Reward,Reward Std Across Seeds,Mean Hazard Entries,Mean Training Time (ms)
+Q-Learning,"[42, 43, 44, 45, 46]",1.0,84.25,1.22,0.254,1197.2
+SARSA,"[42, 43, 44, 45, 46]",1.0,84.89,0.13,0.255,1366.7

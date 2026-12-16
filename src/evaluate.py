@@ -1,8 +1,9 @@
 """Reproducible benchmarking, metric aggregation, and Matplotlib visualizations.
 
 Runs deterministic (p_slip=0.0) and stochastic (p_slip=0.20, 200 rollouts)
-experiments across Classical Search (BFS, UCS, A*), MDP (Value Iteration),
-and Reinforcement Learning (Q-Learning, SARSA), then exports raw rollouts,
+experiments across Classical Search (BFS, UCS, A* Manhattan, A* Euclidean),
+MDP Planning (Value Iteration, Policy Iteration), and Reinforcement Learning
+(Q-Learning, SARSA + 5-seed robustness check), then exports raw rollouts,
 summary tables, and publication-ready figures.
 """
 
@@ -22,9 +23,9 @@ import numpy as np
 import pandas as pd
 
 from src.environment import ACTION_ARROWS, Action, CellType, DeliveryEnv, EnvConfig, State
-from src.mdp import MDPResult, format_value_and_policy, value_iteration
+from src.mdp import MDPResult, format_value_and_policy, policy_iteration, value_iteration
 from src.rl import RLConfig, RLResult, q_learning, sarsa
-from src.search import SearchResult, astar, bfs, ucs
+from src.search import SearchResult, astar, bfs, euclidean_distance, manhattan_distance, ucs
 
 RESULTS_DIR = Path("results")
 RAW_DIR = RESULTS_DIR / "raw"
@@ -36,6 +37,7 @@ DEFAULT_NUM_ROLLOUTS = 200
 BASE_EVAL_SEED = 1000
 MDP_GAMMA = 0.90
 MDP_THETA = 1e-4
+RL_ROBUSTNESS_SEEDS: Tuple[int, ...] = (42, 43, 44, 45, 46)
 
 
 @dataclass(frozen=True)
@@ -186,7 +188,7 @@ def _summarize_records(
     mdp_state_updates: Optional[int] = None,
     rl_episodes: Optional[int] = None,
 ) -> Dict[str, object]:
-    """Aggregate rollout records into a single summary row with separate timing/compute columns."""
+    """Aggregate rollout records into a summary row with separate timing/compute columns."""
     df = pd.DataFrame([r.__dict__ for r in records])
     return {
         "Scenario": records[0].scenario,
@@ -282,7 +284,7 @@ def plot_path_visualization(
     panels = [
         ("BFS (Min Steps)", search_results["BFS"].path, "#2563EB"),
         ("UCS (Min Cost)", search_results["UCS"].path, "#7C3AED"),
-        ("A* (Manhattan)", search_results["A*"].path, "#059669"),
+        ("A* (Manhattan)", search_results["A* (Manhattan)"].path, "#059669"),
         ("MDP Value Iteration", mdp_det_path, "#D97706"),
     ]
 
@@ -317,7 +319,7 @@ def plot_value_function_heatmaps(
     """Save Value Function heatmaps with greedy policy arrows for p_slip=0 vs p_slip=0.20."""
     fig, axes = plt.subplots(1, 2, figsize=(11.5, 5.0))
     configs = [
-        (f"Deterministic MDP (p_slip = 0.00)", det_mdp),
+        ("Deterministic MDP (p_slip = 0.00)", det_mdp),
         (f"Stochastic MDP (p_slip = {DEFAULT_STOCHASTIC_SLIP:.2f})", sto_mdp),
     ]
 
@@ -421,17 +423,16 @@ def plot_stochastic_benchmark_summary(
     stochastic_df: pd.DataFrame, output_path: Path
 ) -> None:
     """Save multi-metric bar chart comparing all approaches in Stochastic mode."""
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
+    fig, axes = plt.subplots(1, 3, figsize=(16, 4.8))
     algos = stochastic_df["Algorithm"].tolist()
-    colors = ["#64748B", "#475569", "#334155", "#D97706", "#2563EB", "#EA580C"]
+    palette = ["#64748B", "#475569", "#334155", "#0F766E", "#D97706", "#B45309", "#2563EB", "#EA580C"]
+    colors = palette[: len(algos)]
 
-    # Panel 1: Success Rate
     axes[0].bar(algos, stochastic_df["Success Rate"] * 100.0, color=colors)
     axes[0].set_title("Success Rate (%)", fontweight="bold")
     axes[0].set_ylim(0, 110)
     axes[0].grid(axis="y", linestyle="--", alpha=0.4)
 
-    # Panel 2: Average Reward (with std error bars)
     axes[1].bar(
         algos,
         stochastic_df["Avg Reward"],
@@ -442,13 +443,12 @@ def plot_stochastic_benchmark_summary(
     axes[1].set_title("Average Reward (± 1 SD)", fontweight="bold")
     axes[1].grid(axis="y", linestyle="--", alpha=0.4)
 
-    # Panel 3: Average Hazard Entries
     axes[2].bar(algos, stochastic_df["Avg Hazard Entries"], color=colors)
     axes[2].set_title("Avg Hazard Entries / Episode", fontweight="bold")
     axes[2].grid(axis="y", linestyle="--", alpha=0.4)
 
     for ax in axes:
-        ax.tick_params(axis="x", rotation=25)
+        ax.tick_params(axis="x", rotation=32)
 
     fig.suptitle(
         f"Stochastic Benchmark Comparison ({DEFAULT_NUM_ROLLOUTS} Rollouts, p_slip = {DEFAULT_STOCHASTIC_SLIP:.2f})",
@@ -461,12 +461,56 @@ def plot_stochastic_benchmark_summary(
     plt.close(fig)
 
 
+def run_rl_multiseed_robustness(
+    p_slip: float = DEFAULT_STOCHASTIC_SLIP,
+    num_rollouts: int = DEFAULT_NUM_ROLLOUTS,
+    episodes: int = 2000,
+    seeds: Tuple[int, ...] = RL_ROBUSTNESS_SEEDS,
+) -> pd.DataFrame:
+    """Evaluate Q-Learning and SARSA across multiple fixed training seeds."""
+    rows: List[Dict[str, object]] = []
+    eval_env = DeliveryEnv(EnvConfig(p_slip=p_slip, seed=42))
+
+    for algo_name, train_fn in (("Q-Learning", q_learning), ("SARSA", sarsa)):
+        seed_rewards: List[float] = []
+        seed_success: List[float] = []
+        seed_hazards: List[float] = []
+        seed_times: List[float] = []
+
+        for seed in seeds:
+            cfg = RLConfig(alpha=0.10, gamma=MDP_GAMMA, episodes=episodes, seed=seed)
+            train_env = DeliveryEnv(EnvConfig(p_slip=p_slip, seed=seed))
+            res = train_fn(train_env, cfg)
+            recs, _ = evaluate_policy(
+                eval_env, res.policy, "Stochastic", algo_name, num_rollouts=num_rollouts
+            )
+            df = pd.DataFrame([r.__dict__ for r in recs])
+            seed_rewards.append(float(df["total_reward"].mean()))
+            seed_success.append(float(df["success"].mean()))
+            seed_hazards.append(float(df["hazard_entries"].mean()))
+            seed_times.append(res.training_time * 1000.0)
+
+        rows.append(
+            {
+                "Algorithm": algo_name,
+                "Training Seeds": str(list(seeds)),
+                "Mean Success Rate": round(float(np.mean(seed_success)), 4),
+                "Mean Reward": round(float(np.mean(seed_rewards)), 2),
+                "Reward Std Across Seeds": round(float(np.std(seed_rewards, ddof=0)), 2),
+                "Mean Hazard Entries": round(float(np.mean(seed_hazards)), 3),
+                "Mean Training Time (ms)": round(float(np.mean(seed_times)), 1),
+            }
+        )
+
+    return pd.DataFrame(rows)
+
+
 def run_benchmark(
     num_rollouts: int = DEFAULT_NUM_ROLLOUTS,
     p_slip: float = DEFAULT_STOCHASTIC_SLIP,
     rl_episodes: int = 2000,
-) -> Tuple[pd.DataFrame, pd.DataFrame]:
-    """Run full deterministic and stochastic benchmarks and save all artifacts."""
+) -> Tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Run full deterministic, stochastic, and multi-seed RL benchmarks."""
     for directory in (RAW_DIR, TABLES_DIR, FIGURES_DIR):
         directory.mkdir(parents=True, exist_ok=True)
 
@@ -478,21 +522,24 @@ def run_benchmark(
     search_results: Dict[str, SearchResult] = {
         "BFS": bfs(det_env),
         "UCS": ucs(det_env),
-        "A*": astar(det_env),
+        "A* (Manhattan)": astar(det_env, manhattan_distance, "A* (Manhattan)"),
+        "A* (Euclidean)": astar(det_env, euclidean_distance, "A* (Euclidean)"),
     }
 
-    # --- 2. MDP Value Iteration ---
-    det_mdp = value_iteration(det_env, gamma=MDP_GAMMA, theta=MDP_THETA)
-    sto_mdp = value_iteration(sto_env, gamma=MDP_GAMMA, theta=MDP_THETA)
+    # --- 2. MDP Planning (Value Iteration & Policy Iteration) ---
+    det_vi = value_iteration(det_env, gamma=MDP_GAMMA, theta=MDP_THETA)
+    det_pi = policy_iteration(det_env, gamma=MDP_GAMMA, theta=MDP_THETA)
+    sto_vi = value_iteration(sto_env, gamma=MDP_GAMMA, theta=MDP_THETA)
+    sto_pi = policy_iteration(sto_env, gamma=MDP_GAMMA, theta=MDP_THETA)
 
-    # --- 3. Reinforcement Learning ---
+    # --- 3. Reinforcement Learning (baseline seed=42) ---
     det_ql = q_learning(DeliveryEnv(EnvConfig(p_slip=0.0, seed=42)), rl_cfg)
     det_sarsa = sarsa(DeliveryEnv(EnvConfig(p_slip=0.0, seed=42)), rl_cfg)
 
     sto_ql = q_learning(DeliveryEnv(EnvConfig(p_slip=p_slip, seed=42)), rl_cfg)
     sto_sarsa = sarsa(DeliveryEnv(EnvConfig(p_slip=p_slip, seed=42)), rl_cfg)
 
-    # --- 4. Evaluate Deterministic Scenario (1 exact rollout per method) ---
+    # --- 4. Evaluate Deterministic Scenario ---
     det_raw: List[RolloutRecord] = []
     det_summary: List[Dict[str, object]] = []
 
@@ -510,19 +557,20 @@ def run_benchmark(
             )
         )
 
-    recs, ev_t = evaluate_policy(
-        det_env, det_mdp.policy, "Deterministic", "Value Iteration", num_rollouts=1
-    )
-    det_raw.extend(recs)
-    det_summary.append(
-        _summarize_records(
-            recs,
-            eval_time_sec=ev_t,
-            planning_time_sec=det_mdp.planning_time,
-            mdp_iterations=det_mdp.iterations,
-            mdp_state_updates=det_mdp.state_updates,
+    for mdp_res in (det_vi, det_pi):
+        recs, ev_t = evaluate_policy(
+            det_env, mdp_res.policy, "Deterministic", mdp_res.algorithm, num_rollouts=1
         )
-    )
+        det_raw.extend(recs)
+        det_summary.append(
+            _summarize_records(
+                recs,
+                eval_time_sec=ev_t,
+                planning_time_sec=mdp_res.planning_time,
+                mdp_iterations=mdp_res.iterations,
+                mdp_state_updates=mdp_res.state_updates,
+            )
+        )
 
     for rl_res in (det_ql, det_sarsa):
         recs, ev_t = evaluate_policy(
@@ -538,7 +586,7 @@ def run_benchmark(
             )
         )
 
-    # --- 5. Evaluate Stochastic Scenario (200 seeded rollouts per method) ---
+    # --- 5. Evaluate Stochastic Scenario ---
     sto_raw: List[RolloutRecord] = []
     sto_summary: List[Dict[str, object]] = []
 
@@ -556,19 +604,20 @@ def run_benchmark(
             )
         )
 
-    recs, ev_t = evaluate_policy(
-        sto_env, sto_mdp.policy, "Stochastic", "Value Iteration", num_rollouts=num_rollouts
-    )
-    sto_raw.extend(recs)
-    sto_summary.append(
-        _summarize_records(
-            recs,
-            eval_time_sec=ev_t,
-            planning_time_sec=sto_mdp.planning_time,
-            mdp_iterations=sto_mdp.iterations,
-            mdp_state_updates=sto_mdp.state_updates,
+    for mdp_res in (sto_vi, sto_pi):
+        recs, ev_t = evaluate_policy(
+            sto_env, mdp_res.policy, "Stochastic", mdp_res.algorithm, num_rollouts=num_rollouts
         )
-    )
+        sto_raw.extend(recs)
+        sto_summary.append(
+            _summarize_records(
+                recs,
+                eval_time_sec=ev_t,
+                planning_time_sec=mdp_res.planning_time,
+                mdp_iterations=mdp_res.iterations,
+                mdp_state_updates=mdp_res.state_updates,
+            )
+        )
 
     for rl_res in (sto_ql, sto_sarsa):
         recs, ev_t = evaluate_policy(
@@ -584,7 +633,12 @@ def run_benchmark(
             )
         )
 
-    # --- 6. Save Raw Data & Summary Tables ---
+    # --- 6. Multi-Seed RL Robustness Check ---
+    multiseed_df = run_rl_multiseed_robustness(
+        p_slip=p_slip, num_rollouts=num_rollouts, episodes=rl_episodes
+    )
+
+    # --- 7. Save Raw Data & Summary Tables ---
     pd.DataFrame([r.__dict__ for r in det_raw]).to_csv(
         RAW_DIR / "deterministic_rollouts.csv", index=False
     )
@@ -612,35 +666,32 @@ def run_benchmark(
     sto_df = pd.DataFrame(sto_summary)
     det_df.to_csv(TABLES_DIR / "deterministic_summary.csv", index=False)
     sto_df.to_csv(TABLES_DIR / "stochastic_summary.csv", index=False)
+    multiseed_df.to_csv(TABLES_DIR / "rl_multiseed_robustness.csv", index=False)
 
-    # --- 7. Generate Required Figures ---
-    mdp_det_path = trace_deterministic_policy_path(det_env, det_mdp.policy)
+    # --- 8. Generate Figures ---
+    mdp_det_path = trace_deterministic_policy_path(det_env, det_vi.policy)
     plot_path_visualization(
         det_env, search_results, mdp_det_path, FIGURES_DIR / "path_visualization.png"
     )
     plot_value_function_heatmaps(
-        det_env, det_mdp, sto_mdp, FIGURES_DIR / "value_function_heatmap.png"
+        det_env, det_vi, sto_vi, FIGURES_DIR / "value_function_heatmap.png"
     )
     plot_rl_learning_curves(sto_ql, sto_sarsa, FIGURES_DIR / "rl_learning_curve.png")
     plot_stochastic_benchmark_summary(
         sto_df, FIGURES_DIR / "stochastic_benchmark_comparison.png"
     )
 
-    # --- 8. Print Text Diagnostics & Summaries ---
-    print("\n=== Deterministic MDP Value Function & Policy ===")
-    print(format_value_and_policy(det_env, det_mdp))
-
-    print(f"\n=== Stochastic MDP (p_slip={p_slip}) Value Function & Policy ===")
-    print(format_value_and_policy(sto_env, sto_mdp))
-
     print("\n=== Deterministic Summary ===")
     print(det_df.to_string(index=False))
 
     print(f"\n=== Stochastic Summary ({num_rollouts} rollouts, p_slip={p_slip}) ===")
     print(sto_df.to_string(index=False))
+
+    print("\n=== Multi-Seed RL Robustness (5 Training Seeds) ===")
+    print(multiseed_df.to_string(index=False))
     print(f"\nSaved tables to {TABLES_DIR} and figures to {FIGURES_DIR}.")
 
-    return det_df, sto_df
+    return det_df, sto_df, multiseed_df
 
 
 if __name__ == "__main__":

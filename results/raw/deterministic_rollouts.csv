@@ -1,7 +1,9 @@
 scenario,algorithm,rollout_id,seed,success,total_reward,total_cost,steps,hazard_entries
 Deterministic,BFS,0,1000,1,93.0,8.0,8,0
 Deterministic,UCS,0,1000,1,93.0,8.0,8,0
-Deterministic,A*,0,1000,1,93.0,8.0,8,0
+Deterministic,A* (Manhattan),0,1000,1,93.0,8.0,8,0
+Deterministic,A* (Euclidean),0,1000,1,93.0,8.0,8,0
 Deterministic,Value Iteration,0,1000,1,93.0,8.0,8,0
+Deterministic,Policy Iteration,0,1000,1,93.0,8.0,8,0
 Deterministic,Q-Learning,0,1000,1,93.0,8.0,8,0
 Deterministic,SARSA,0,1000,1,93.0,8.0,8,0
