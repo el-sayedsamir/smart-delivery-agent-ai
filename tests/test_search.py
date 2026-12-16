@@ -3,7 +3,7 @@
 import math
 
 from src.environment import DeliveryEnv, EnvConfig
-from src.search import astar, bfs, manhattan_distance, ucs
+from src.search import astar, bfs, euclidean_distance, manhattan_distance, ucs
 
 
 def _assert_valid_path(env: DeliveryEnv, path: list, actions: list) -> None:
@@ -101,3 +101,16 @@ def test_unreachable_goal_returns_not_found() -> None:
         assert result.path == []
         assert result.actions == []
         assert math.isinf(result.total_path_cost)
+
+
+def test_euclidean_heuristic_is_admissible_and_dominated_by_manhattan() -> None:
+    """A* with Euclidean heuristic finds optimal cost; Manhattan dominates it."""
+    env = DeliveryEnv(EnvConfig(p_slip=0.0))
+    res_man = astar(env, heuristic=manhattan_distance, algorithm_name="A* (Manhattan)")
+    res_euc = astar(env, heuristic=euclidean_distance, algorithm_name="A* (Euclidean)")
+
+    assert res_man.found and res_euc.found
+    assert math.isclose(res_man.total_path_cost, res_euc.total_path_cost)
+    assert res_man.expanded_nodes <= res_euc.expanded_nodes
+    for state in env.get_traversable_states():
+        assert euclidean_distance(state, env.goal) <= manhattan_distance(state, env.goal) + 1e-9

@@ -8,6 +8,7 @@ and return both state paths and open-loop action sequences.
 from __future__ import annotations
 
 import heapq
+import math
 import time
 from collections import deque
 from dataclasses import dataclass
@@ -36,6 +37,9 @@ def manhattan_distance(state: State, goal: State) -> float:
     """Admissible baseline heuristic for 4-directional movement (min cost = 1)."""
     return float(abs(state[0] - goal[0]) + abs(state[1] - goal[1]))
 
+def euclidean_distance(state: State, goal: State) -> float:
+    """Admissible Euclidean heuristic (always <= Manhattan on a 4-direction grid)."""
+    return float(math.hypot(state[0] - goal[0], state[1] - goal[1]))
 
 def _reconstruct_path(
     came_from: Dict[State, Tuple[Optional[State], Optional[Action]]],

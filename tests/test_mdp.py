@@ -3,7 +3,7 @@
 import math
 
 from src.environment import Action, DeliveryEnv, EnvConfig
-from src.mdp import format_value_and_policy, value_iteration
+from src.mdp import format_value_and_policy, policy_iteration, value_iteration
 
 
 def test_value_iteration_converges_deterministic_and_stochastic() -> None:
@@ -74,3 +74,15 @@ def test_value_iteration_is_deterministic_and_reproducible() -> None:
     assert res1.policy == res2.policy
     assert res1.values == res2.values
     assert "Greedy Policy:" in format_value_and_policy(env, res1)
+
+def test_policy_iteration_matches_value_iteration_optimal_solution() -> None:
+    """Policy Iteration must converge to the same optimal policy and values as Value Iteration."""
+    for p_slip in (0.0, 0.20):
+        env = DeliveryEnv(EnvConfig(p_slip=p_slip))
+        vi_res = value_iteration(env, gamma=0.90, theta=1e-4)
+        pi_res = policy_iteration(env, gamma=0.90, theta=1e-4)
+
+        assert pi_res.converged is True
+        assert pi_res.policy == vi_res.policy
+        for s in env.get_traversable_states():
+            assert math.isclose(pi_res.values[s], vi_res.values[s], abs_tol=1e-2)

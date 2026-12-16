@@ -141,6 +141,70 @@ def value_iteration(
         planning_time=planning_time,
     )
 
+def policy_iteration(
+    env: DeliveryEnv,
+    gamma: float = 0.90,
+    theta: float = 1e-4,
+    max_iterations: int = 1000,
+    eval_max_iterations: int = 1000,
+) -> MDPResult:
+    """Solve the delivery MDP using exact Policy Iteration.
+
+    Alternates between iterative policy evaluation and greedy policy improvement
+    until the policy stabilizes.
+    """
+    if not (0.0 <= gamma < 1.0):
+        raise ValueError(f"gamma must be in [0, 1), got {gamma}.")
+    if theta <= 0.0:
+        raise ValueError(f"theta must be positive, got {theta}.")
+
+    start_time = time.perf_counter()
+
+    traversable = env.get_traversable_states()
+    non_terminal = [s for s in traversable if not env.is_terminal(s)]
+    values: Dict[State, float] = {s: 0.0 for s in traversable}
+    policy: Dict[State, Action] = {s: Action.UP for s in non_terminal}
+
+    iterations = 0
+    state_updates = 0
+    converged = False
+
+    for iteration in range(1, max_iterations + 1):
+        # 1. Iterative Policy Evaluation
+        for _ in range(eval_max_iterations):
+            new_values: Dict[State, float] = {env.goal: 0.0}
+            max_delta = 0.0
+            for state in non_terminal:
+                v_new = _expected_action_value(env, state, policy[state], values, gamma)
+                new_values[state] = v_new
+                state_updates += 1
+                delta = abs(v_new - values[state])
+                if delta > max_delta:
+                    max_delta = delta
+            values = new_values
+            if max_delta < theta:
+                break
+
+        # 2. Policy Improvement
+        new_policy = extract_greedy_policy(env, values, gamma=gamma)
+        iterations = iteration
+
+        if new_policy == policy:
+            converged = True
+            break
+        policy = new_policy
+
+    planning_time = time.perf_counter() - start_time
+
+    return MDPResult(
+        algorithm="Policy Iteration",
+        values=values,
+        policy=policy,
+        iterations=iterations,
+        state_updates=state_updates,
+        converged=converged,
+        planning_time=planning_time,
+    )
 
 def format_value_and_policy(env: DeliveryEnv, result: MDPResult) -> str:
     """Format Value Function and Policy arrows as readable text grids."""
