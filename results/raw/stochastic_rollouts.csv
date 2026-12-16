@@ -1,0 +1,1201 @@
+scenario,algorithm,rollout_id,seed,success,total_reward,total_cost,steps,hazard_entries
+Stochastic,BFS,0,1000,1,93.0,8.0,8,0
+Stochastic,BFS,1,1001,0,-27.0,27.0,8,1
+Stochastic,BFS,2,1002,1,93.0,8.0,8,0
+Stochastic,BFS,3,1003,1,93.0,8.0,8,0
+Stochastic,BFS,4,1004,0,-27.0,27.0,8,1
+Stochastic,BFS,5,1005,0,-8.0,8.0,8,0
+Stochastic,BFS,6,1006,1,93.0,8.0,8,0
+Stochastic,BFS,7,1007,0,-8.0,8.0,8,0
+Stochastic,BFS,8,1008,0,-8.0,8.0,8,0
+Stochastic,BFS,9,1009,0,-27.0,27.0,8,1
+Stochastic,BFS,10,1010,0,-12.0,12.0,8,0
+Stochastic,BFS,11,1011,0,-8.0,8.0,8,0
+Stochastic,BFS,12,1012,0,-27.0,27.0,8,1
+Stochastic,BFS,13,1013,1,93.0,8.0,8,0
+Stochastic,BFS,14,1014,0,-35.0,35.0,8,1
+Stochastic,BFS,15,1015,1,93.0,8.0,8,0
+Stochastic,BFS,16,1016,0,-8.0,8.0,8,0
+Stochastic,BFS,17,1017,0,-31.0,31.0,8,1
+Stochastic,BFS,18,1018,0,-8.0,8.0,8,0
+Stochastic,BFS,19,1019,0,-27.0,27.0,8,1
+Stochastic,BFS,20,1020,1,93.0,8.0,8,0
+Stochastic,BFS,21,1021,1,70.0,31.0,8,1
+Stochastic,BFS,22,1022,0,-31.0,31.0,8,1
+Stochastic,BFS,23,1023,0,-31.0,31.0,8,1
+Stochastic,BFS,24,1024,0,-46.0,46.0,8,2
+Stochastic,BFS,25,1025,0,-31.0,31.0,8,1
+Stochastic,BFS,26,1026,1,93.0,8.0,8,0
+Stochastic,BFS,27,1027,0,-8.0,8.0,8,0
+Stochastic,BFS,28,1028,0,-31.0,31.0,8,1
+Stochastic,BFS,29,1029,0,-8.0,8.0,8,0
+Stochastic,BFS,30,1030,0,-8.0,8.0,8,0
+Stochastic,BFS,31,1031,0,-31.0,31.0,8,1
+Stochastic,BFS,32,1032,0,-27.0,27.0,8,1
+Stochastic,BFS,33,1033,0,-8.0,8.0,8,0
+Stochastic,BFS,34,1034,0,-31.0,31.0,8,1
+Stochastic,BFS,35,1035,0,-46.0,46.0,8,2
+Stochastic,BFS,36,1036,0,-31.0,31.0,8,1
+Stochastic,BFS,37,1037,0,-8.0,8.0,8,0
+Stochastic,BFS,38,1038,0,-8.0,8.0,8,0
+Stochastic,BFS,39,1039,0,-8.0,8.0,8,0
+Stochastic,BFS,40,1040,0,-8.0,8.0,8,0
+Stochastic,BFS,41,1041,0,-8.0,8.0,8,0
+Stochastic,BFS,42,1042,1,93.0,8.0,8,0
+Stochastic,BFS,43,1043,0,-27.0,27.0,8,1
+Stochastic,BFS,44,1044,0,-12.0,12.0,8,0
+Stochastic,BFS,45,1045,0,-31.0,31.0,8,1
+Stochastic,BFS,46,1046,0,-31.0,31.0,8,1
+Stochastic,BFS,47,1047,1,93.0,8.0,8,0
+Stochastic,BFS,48,1048,0,-31.0,31.0,8,1
+Stochastic,BFS,49,1049,0,-8.0,8.0,8,0
+Stochastic,BFS,50,1050,0,-31.0,31.0,8,1
+Stochastic,BFS,51,1051,0,-8.0,8.0,8,0
+Stochastic,BFS,52,1052,0,-31.0,31.0,8,1
+Stochastic,BFS,53,1053,0,-8.0,8.0,8,0
+Stochastic,BFS,54,1054,0,-16.0,16.0,8,0
+Stochastic,BFS,55,1055,1,93.0,8.0,8,0
+Stochastic,BFS,56,1056,0,-31.0,31.0,8,1
+Stochastic,BFS,57,1057,0,-8.0,8.0,8,0
+Stochastic,BFS,58,1058,0,-27.0,27.0,8,1
+Stochastic,BFS,59,1059,0,-8.0,8.0,8,0
+Stochastic,BFS,60,1060,0,-27.0,27.0,8,1
+Stochastic,BFS,61,1061,1,93.0,8.0,8,0
+Stochastic,BFS,62,1062,0,-8.0,8.0,8,0
+Stochastic,BFS,63,1063,0,-12.0,12.0,8,0
+Stochastic,BFS,64,1064,1,93.0,8.0,8,0
+Stochastic,BFS,65,1065,0,-8.0,8.0,8,0
+Stochastic,BFS,66,1066,1,93.0,8.0,8,0
+Stochastic,BFS,67,1067,0,-8.0,8.0,8,0
+Stochastic,BFS,68,1068,0,-31.0,31.0,8,1
+Stochastic,BFS,69,1069,0,-8.0,8.0,8,0
+Stochastic,BFS,70,1070,0,-31.0,31.0,8,1
+Stochastic,BFS,71,1071,0,-31.0,31.0,8,1
+Stochastic,BFS,72,1072,0,-31.0,31.0,8,1
+Stochastic,BFS,73,1073,0,-31.0,31.0,8,1
+Stochastic,BFS,74,1074,0,-31.0,31.0,8,1
+Stochastic,BFS,75,1075,0,-31.0,31.0,8,1
+Stochastic,BFS,76,1076,0,-31.0,31.0,8,1
+Stochastic,BFS,77,1077,0,-31.0,31.0,8,1
+Stochastic,BFS,78,1078,0,-31.0,31.0,8,1
+Stochastic,BFS,79,1079,0,-31.0,31.0,8,1
+Stochastic,BFS,80,1080,0,-8.0,8.0,8,0
+Stochastic,BFS,81,1081,0,-8.0,8.0,8,0
+Stochastic,BFS,82,1082,0,-8.0,8.0,8,0
+Stochastic,BFS,83,1083,0,-31.0,31.0,8,1
+Stochastic,BFS,84,1084,0,-31.0,31.0,8,1
+Stochastic,BFS,85,1085,0,-31.0,31.0,8,1
+Stochastic,BFS,86,1086,0,-31.0,31.0,8,1
+Stochastic,BFS,87,1087,0,-27.0,27.0,8,1
+Stochastic,BFS,88,1088,0,-27.0,27.0,8,1
+Stochastic,BFS,89,1089,0,-27.0,27.0,8,1
+Stochastic,BFS,90,1090,0,-8.0,8.0,8,0
+Stochastic,BFS,91,1091,0,-8.0,8.0,8,0
+Stochastic,BFS,92,1092,0,-46.0,46.0,8,2
+Stochastic,BFS,93,1093,0,-27.0,27.0,8,1
+Stochastic,BFS,94,1094,0,-27.0,27.0,8,1
+Stochastic,BFS,95,1095,0,-8.0,8.0,8,0
+Stochastic,BFS,96,1096,0,-31.0,31.0,8,1
+Stochastic,BFS,97,1097,0,-8.0,8.0,8,0
+Stochastic,BFS,98,1098,0,-31.0,31.0,8,1
+Stochastic,BFS,99,1099,0,-8.0,8.0,8,0
+Stochastic,BFS,100,1100,1,93.0,8.0,8,0
+Stochastic,BFS,101,1101,0,-8.0,8.0,8,0
+Stochastic,BFS,102,1102,0,-31.0,31.0,8,1
+Stochastic,BFS,103,1103,0,-27.0,27.0,8,1
+Stochastic,BFS,104,1104,0,-8.0,8.0,8,0
+Stochastic,BFS,105,1105,1,93.0,8.0,8,0
+Stochastic,BFS,106,1106,0,-8.0,8.0,8,0
+Stochastic,BFS,107,1107,0,-46.0,46.0,8,2
+Stochastic,BFS,108,1108,1,93.0,8.0,8,0
+Stochastic,BFS,109,1109,0,-8.0,8.0,8,0
+Stochastic,BFS,110,1110,0,-8.0,8.0,8,0
+Stochastic,BFS,111,1111,0,-31.0,31.0,8,1
+Stochastic,BFS,112,1112,0,-12.0,12.0,8,0
+Stochastic,BFS,113,1113,0,-8.0,8.0,8,0
+Stochastic,BFS,114,1114,1,93.0,8.0,8,0
+Stochastic,BFS,115,1115,0,-8.0,8.0,8,0
+Stochastic,BFS,116,1116,0,-31.0,31.0,8,1
+Stochastic,BFS,117,1117,1,93.0,8.0,8,0
+Stochastic,BFS,118,1118,0,-31.0,31.0,8,1
+Stochastic,BFS,119,1119,0,-31.0,31.0,8,1
+Stochastic,BFS,120,1120,0,-8.0,8.0,8,0
+Stochastic,BFS,121,1121,0,-31.0,31.0,8,1
+Stochastic,BFS,122,1122,0,-8.0,8.0,8,0
+Stochastic,BFS,123,1123,1,93.0,8.0,8,0
+Stochastic,BFS,124,1124,1,93.0,8.0,8,0
+Stochastic,BFS,125,1125,0,-8.0,8.0,8,0
+Stochastic,BFS,126,1126,1,93.0,8.0,8,0
+Stochastic,BFS,127,1127,0,-31.0,31.0,8,1
+Stochastic,BFS,128,1128,0,-31.0,31.0,8,1
+Stochastic,BFS,129,1129,0,-12.0,12.0,8,0
+Stochastic,BFS,130,1130,0,-8.0,8.0,8,0
+Stochastic,BFS,131,1131,0,-8.0,8.0,8,0
+Stochastic,BFS,132,1132,0,-27.0,27.0,8,1
+Stochastic,BFS,133,1133,0,-31.0,31.0,8,1
+Stochastic,BFS,134,1134,0,-8.0,8.0,8,0
+Stochastic,BFS,135,1135,0,-27.0,27.0,8,1
+Stochastic,BFS,136,1136,0,-8.0,8.0,8,0
+Stochastic,BFS,137,1137,0,-31.0,31.0,8,1
+Stochastic,BFS,138,1138,0,-8.0,8.0,8,0
+Stochastic,BFS,139,1139,0,-54.0,54.0,8,2
+Stochastic,BFS,140,1140,0,-8.0,8.0,8,0
+Stochastic,BFS,141,1141,0,-31.0,31.0,8,1
+Stochastic,BFS,142,1142,1,93.0,8.0,8,0
+Stochastic,BFS,143,1143,0,-31.0,31.0,8,1
+Stochastic,BFS,144,1144,0,-12.0,12.0,8,0
+Stochastic,BFS,145,1145,0,-8.0,8.0,8,0
+Stochastic,BFS,146,1146,0,-8.0,8.0,8,0
+Stochastic,BFS,147,1147,1,93.0,8.0,8,0
+Stochastic,BFS,148,1148,0,-8.0,8.0,8,0
+Stochastic,BFS,149,1149,0,-8.0,8.0,8,0
+Stochastic,BFS,150,1150,0,-50.0,50.0,8,2
+Stochastic,BFS,151,1151,0,-8.0,8.0,8,0
+Stochastic,BFS,152,1152,1,93.0,8.0,8,0
+Stochastic,BFS,153,1153,0,-27.0,27.0,8,1
+Stochastic,BFS,154,1154,0,-8.0,8.0,8,0
+Stochastic,BFS,155,1155,0,-12.0,12.0,8,0
+Stochastic,BFS,156,1156,0,-31.0,31.0,8,1
+Stochastic,BFS,157,1157,0,-12.0,12.0,8,0
+Stochastic,BFS,158,1158,0,-27.0,27.0,8,1
+Stochastic,BFS,159,1159,0,-31.0,31.0,8,1
+Stochastic,BFS,160,1160,0,-31.0,31.0,8,1
+Stochastic,BFS,161,1161,0,-8.0,8.0,8,0
+Stochastic,BFS,162,1162,0,-27.0,27.0,8,1
+Stochastic,BFS,163,1163,0,-31.0,31.0,8,1
+Stochastic,BFS,164,1164,0,-31.0,31.0,8,1
+Stochastic,BFS,165,1165,0,-31.0,31.0,8,1
+Stochastic,BFS,166,1166,0,-8.0,8.0,8,0
+Stochastic,BFS,167,1167,0,-27.0,27.0,8,1
+Stochastic,BFS,168,1168,0,-31.0,31.0,8,1
+Stochastic,BFS,169,1169,0,-31.0,31.0,8,1
+Stochastic,BFS,170,1170,0,-8.0,8.0,8,0
+Stochastic,BFS,171,1171,0,-8.0,8.0,8,0
+Stochastic,BFS,172,1172,0,-31.0,31.0,8,1
+Stochastic,BFS,173,1173,0,-8.0,8.0,8,0
+Stochastic,BFS,174,1174,1,93.0,8.0,8,0
+Stochastic,BFS,175,1175,0,-8.0,8.0,8,0
+Stochastic,BFS,176,1176,0,-31.0,31.0,8,1
+Stochastic,BFS,177,1177,1,93.0,8.0,8,0
+Stochastic,BFS,178,1178,0,-31.0,31.0,8,1
+Stochastic,BFS,179,1179,1,93.0,8.0,8,0
+Stochastic,BFS,180,1180,0,-8.0,8.0,8,0
+Stochastic,BFS,181,1181,1,93.0,8.0,8,0
+Stochastic,BFS,182,1182,0,-27.0,27.0,8,1
+Stochastic,BFS,183,1183,1,93.0,8.0,8,0
+Stochastic,BFS,184,1184,0,-31.0,31.0,8,1
+Stochastic,BFS,185,1185,0,-8.0,8.0,8,0
+Stochastic,BFS,186,1186,0,-27.0,27.0,8,1
+Stochastic,BFS,187,1187,0,-8.0,8.0,8,0
+Stochastic,BFS,188,1188,0,-27.0,27.0,8,1
+Stochastic,BFS,189,1189,0,-31.0,31.0,8,1
+Stochastic,BFS,190,1190,1,93.0,8.0,8,0
+Stochastic,BFS,191,1191,0,-8.0,8.0,8,0
+Stochastic,BFS,192,1192,0,-8.0,8.0,8,0
+Stochastic,BFS,193,1193,1,93.0,8.0,8,0
+Stochastic,BFS,194,1194,0,-31.0,31.0,8,1
+Stochastic,BFS,195,1195,0,-12.0,12.0,8,0
+Stochastic,BFS,196,1196,0,-8.0,8.0,8,0
+Stochastic,BFS,197,1197,0,-8.0,8.0,8,0
+Stochastic,BFS,198,1198,0,-8.0,8.0,8,0
+Stochastic,BFS,199,1199,0,-12.0,12.0,8,0
+Stochastic,UCS,0,1000,1,93.0,8.0,8,0
+Stochastic,UCS,1,1001,0,-27.0,27.0,8,1
+Stochastic,UCS,2,1002,1,93.0,8.0,8,0
+Stochastic,UCS,3,1003,1,93.0,8.0,8,0
+Stochastic,UCS,4,1004,0,-27.0,27.0,8,1
+Stochastic,UCS,5,1005,0,-8.0,8.0,8,0
+Stochastic,UCS,6,1006,1,93.0,8.0,8,0
+Stochastic,UCS,7,1007,0,-8.0,8.0,8,0
+Stochastic,UCS,8,1008,0,-8.0,8.0,8,0
+Stochastic,UCS,9,1009,0,-27.0,27.0,8,1
+Stochastic,UCS,10,1010,0,-12.0,12.0,8,0
+Stochastic,UCS,11,1011,0,-8.0,8.0,8,0
+Stochastic,UCS,12,1012,0,-27.0,27.0,8,1
+Stochastic,UCS,13,1013,1,93.0,8.0,8,0
+Stochastic,UCS,14,1014,0,-35.0,35.0,8,1
+Stochastic,UCS,15,1015,1,93.0,8.0,8,0
+Stochastic,UCS,16,1016,0,-8.0,8.0,8,0
+Stochastic,UCS,17,1017,0,-31.0,31.0,8,1
+Stochastic,UCS,18,1018,0,-8.0,8.0,8,0
+Stochastic,UCS,19,1019,0,-27.0,27.0,8,1
+Stochastic,UCS,20,1020,1,93.0,8.0,8,0
+Stochastic,UCS,21,1021,1,70.0,31.0,8,1
+Stochastic,UCS,22,1022,0,-31.0,31.0,8,1
+Stochastic,UCS,23,1023,0,-31.0,31.0,8,1
+Stochastic,UCS,24,1024,0,-46.0,46.0,8,2
+Stochastic,UCS,25,1025,0,-31.0,31.0,8,1
+Stochastic,UCS,26,1026,1,93.0,8.0,8,0
+Stochastic,UCS,27,1027,0,-8.0,8.0,8,0
+Stochastic,UCS,28,1028,0,-31.0,31.0,8,1
+Stochastic,UCS,29,1029,0,-8.0,8.0,8,0
+Stochastic,UCS,30,1030,0,-8.0,8.0,8,0
+Stochastic,UCS,31,1031,0,-31.0,31.0,8,1
+Stochastic,UCS,32,1032,0,-27.0,27.0,8,1
+Stochastic,UCS,33,1033,0,-8.0,8.0,8,0
+Stochastic,UCS,34,1034,0,-31.0,31.0,8,1
+Stochastic,UCS,35,1035,0,-46.0,46.0,8,2
+Stochastic,UCS,36,1036,0,-31.0,31.0,8,1
+Stochastic,UCS,37,1037,0,-8.0,8.0,8,0
+Stochastic,UCS,38,1038,0,-8.0,8.0,8,0
+Stochastic,UCS,39,1039,0,-8.0,8.0,8,0
+Stochastic,UCS,40,1040,0,-8.0,8.0,8,0
+Stochastic,UCS,41,1041,0,-8.0,8.0,8,0
+Stochastic,UCS,42,1042,1,93.0,8.0,8,0
+Stochastic,UCS,43,1043,0,-27.0,27.0,8,1
+Stochastic,UCS,44,1044,0,-12.0,12.0,8,0
+Stochastic,UCS,45,1045,0,-31.0,31.0,8,1
+Stochastic,UCS,46,1046,0,-31.0,31.0,8,1
+Stochastic,UCS,47,1047,1,93.0,8.0,8,0
+Stochastic,UCS,48,1048,0,-31.0,31.0,8,1
+Stochastic,UCS,49,1049,0,-8.0,8.0,8,0
+Stochastic,UCS,50,1050,0,-31.0,31.0,8,1
+Stochastic,UCS,51,1051,0,-8.0,8.0,8,0
+Stochastic,UCS,52,1052,0,-31.0,31.0,8,1
+Stochastic,UCS,53,1053,0,-8.0,8.0,8,0
+Stochastic,UCS,54,1054,0,-16.0,16.0,8,0
+Stochastic,UCS,55,1055,1,93.0,8.0,8,0
+Stochastic,UCS,56,1056,0,-31.0,31.0,8,1
+Stochastic,UCS,57,1057,0,-8.0,8.0,8,0
+Stochastic,UCS,58,1058,0,-27.0,27.0,8,1
+Stochastic,UCS,59,1059,0,-8.0,8.0,8,0
+Stochastic,UCS,60,1060,0,-27.0,27.0,8,1
+Stochastic,UCS,61,1061,1,93.0,8.0,8,0
+Stochastic,UCS,62,1062,0,-8.0,8.0,8,0
+Stochastic,UCS,63,1063,0,-12.0,12.0,8,0
+Stochastic,UCS,64,1064,1,93.0,8.0,8,0
+Stochastic,UCS,65,1065,0,-8.0,8.0,8,0
+Stochastic,UCS,66,1066,1,93.0,8.0,8,0
+Stochastic,UCS,67,1067,0,-8.0,8.0,8,0
+Stochastic,UCS,68,1068,0,-31.0,31.0,8,1
+Stochastic,UCS,69,1069,0,-8.0,8.0,8,0
+Stochastic,UCS,70,1070,0,-31.0,31.0,8,1
+Stochastic,UCS,71,1071,0,-31.0,31.0,8,1
+Stochastic,UCS,72,1072,0,-31.0,31.0,8,1
+Stochastic,UCS,73,1073,0,-31.0,31.0,8,1
+Stochastic,UCS,74,1074,0,-31.0,31.0,8,1
+Stochastic,UCS,75,1075,0,-31.0,31.0,8,1
+Stochastic,UCS,76,1076,0,-31.0,31.0,8,1
+Stochastic,UCS,77,1077,0,-31.0,31.0,8,1
+Stochastic,UCS,78,1078,0,-31.0,31.0,8,1
+Stochastic,UCS,79,1079,0,-31.0,31.0,8,1
+Stochastic,UCS,80,1080,0,-8.0,8.0,8,0
+Stochastic,UCS,81,1081,0,-8.0,8.0,8,0
+Stochastic,UCS,82,1082,0,-8.0,8.0,8,0
+Stochastic,UCS,83,1083,0,-31.0,31.0,8,1
+Stochastic,UCS,84,1084,0,-31.0,31.0,8,1
+Stochastic,UCS,85,1085,0,-31.0,31.0,8,1
+Stochastic,UCS,86,1086,0,-31.0,31.0,8,1
+Stochastic,UCS,87,1087,0,-27.0,27.0,8,1
+Stochastic,UCS,88,1088,0,-27.0,27.0,8,1
+Stochastic,UCS,89,1089,0,-27.0,27.0,8,1
+Stochastic,UCS,90,1090,0,-8.0,8.0,8,0
+Stochastic,UCS,91,1091,0,-8.0,8.0,8,0
+Stochastic,UCS,92,1092,0,-46.0,46.0,8,2
+Stochastic,UCS,93,1093,0,-27.0,27.0,8,1
+Stochastic,UCS,94,1094,0,-27.0,27.0,8,1
+Stochastic,UCS,95,1095,0,-8.0,8.0,8,0
+Stochastic,UCS,96,1096,0,-31.0,31.0,8,1
+Stochastic,UCS,97,1097,0,-8.0,8.0,8,0
+Stochastic,UCS,98,1098,0,-31.0,31.0,8,1
+Stochastic,UCS,99,1099,0,-8.0,8.0,8,0
+Stochastic,UCS,100,1100,1,93.0,8.0,8,0
+Stochastic,UCS,101,1101,0,-8.0,8.0,8,0
+Stochastic,UCS,102,1102,0,-31.0,31.0,8,1
+Stochastic,UCS,103,1103,0,-27.0,27.0,8,1
+Stochastic,UCS,104,1104,0,-8.0,8.0,8,0
+Stochastic,UCS,105,1105,1,93.0,8.0,8,0
+Stochastic,UCS,106,1106,0,-8.0,8.0,8,0
+Stochastic,UCS,107,1107,0,-46.0,46.0,8,2
+Stochastic,UCS,108,1108,1,93.0,8.0,8,0
+Stochastic,UCS,109,1109,0,-8.0,8.0,8,0
+Stochastic,UCS,110,1110,0,-8.0,8.0,8,0
+Stochastic,UCS,111,1111,0,-31.0,31.0,8,1
+Stochastic,UCS,112,1112,0,-12.0,12.0,8,0
+Stochastic,UCS,113,1113,0,-8.0,8.0,8,0
+Stochastic,UCS,114,1114,1,93.0,8.0,8,0
+Stochastic,UCS,115,1115,0,-8.0,8.0,8,0
+Stochastic,UCS,116,1116,0,-31.0,31.0,8,1
+Stochastic,UCS,117,1117,1,93.0,8.0,8,0
+Stochastic,UCS,118,1118,0,-31.0,31.0,8,1
+Stochastic,UCS,119,1119,0,-31.0,31.0,8,1
+Stochastic,UCS,120,1120,0,-8.0,8.0,8,0
+Stochastic,UCS,121,1121,0,-31.0,31.0,8,1
+Stochastic,UCS,122,1122,0,-8.0,8.0,8,0
+Stochastic,UCS,123,1123,1,93.0,8.0,8,0
+Stochastic,UCS,124,1124,1,93.0,8.0,8,0
+Stochastic,UCS,125,1125,0,-8.0,8.0,8,0
+Stochastic,UCS,126,1126,1,93.0,8.0,8,0
+Stochastic,UCS,127,1127,0,-31.0,31.0,8,1
+Stochastic,UCS,128,1128,0,-31.0,31.0,8,1
+Stochastic,UCS,129,1129,0,-12.0,12.0,8,0
+Stochastic,UCS,130,1130,0,-8.0,8.0,8,0
+Stochastic,UCS,131,1131,0,-8.0,8.0,8,0
+Stochastic,UCS,132,1132,0,-27.0,27.0,8,1
+Stochastic,UCS,133,1133,0,-31.0,31.0,8,1
+Stochastic,UCS,134,1134,0,-8.0,8.0,8,0
+Stochastic,UCS,135,1135,0,-27.0,27.0,8,1
+Stochastic,UCS,136,1136,0,-8.0,8.0,8,0
+Stochastic,UCS,137,1137,0,-31.0,31.0,8,1
+Stochastic,UCS,138,1138,0,-8.0,8.0,8,0
+Stochastic,UCS,139,1139,0,-54.0,54.0,8,2
+Stochastic,UCS,140,1140,0,-8.0,8.0,8,0
+Stochastic,UCS,141,1141,0,-31.0,31.0,8,1
+Stochastic,UCS,142,1142,1,93.0,8.0,8,0
+Stochastic,UCS,143,1143,0,-31.0,31.0,8,1
+Stochastic,UCS,144,1144,0,-12.0,12.0,8,0
+Stochastic,UCS,145,1145,0,-8.0,8.0,8,0
+Stochastic,UCS,146,1146,0,-8.0,8.0,8,0
+Stochastic,UCS,147,1147,1,93.0,8.0,8,0
+Stochastic,UCS,148,1148,0,-8.0,8.0,8,0
+Stochastic,UCS,149,1149,0,-8.0,8.0,8,0
+Stochastic,UCS,150,1150,0,-50.0,50.0,8,2
+Stochastic,UCS,151,1151,0,-8.0,8.0,8,0
+Stochastic,UCS,152,1152,1,93.0,8.0,8,0
+Stochastic,UCS,153,1153,0,-27.0,27.0,8,1
+Stochastic,UCS,154,1154,0,-8.0,8.0,8,0
+Stochastic,UCS,155,1155,0,-12.0,12.0,8,0
+Stochastic,UCS,156,1156,0,-31.0,31.0,8,1
+Stochastic,UCS,157,1157,0,-12.0,12.0,8,0
+Stochastic,UCS,158,1158,0,-27.0,27.0,8,1
+Stochastic,UCS,159,1159,0,-31.0,31.0,8,1
+Stochastic,UCS,160,1160,0,-31.0,31.0,8,1
+Stochastic,UCS,161,1161,0,-8.0,8.0,8,0
+Stochastic,UCS,162,1162,0,-27.0,27.0,8,1
+Stochastic,UCS,163,1163,0,-31.0,31.0,8,1
+Stochastic,UCS,164,1164,0,-31.0,31.0,8,1
+Stochastic,UCS,165,1165,0,-31.0,31.0,8,1
+Stochastic,UCS,166,1166,0,-8.0,8.0,8,0
+Stochastic,UCS,167,1167,0,-27.0,27.0,8,1
+Stochastic,UCS,168,1168,0,-31.0,31.0,8,1
+Stochastic,UCS,169,1169,0,-31.0,31.0,8,1
+Stochastic,UCS,170,1170,0,-8.0,8.0,8,0
+Stochastic,UCS,171,1171,0,-8.0,8.0,8,0
+Stochastic,UCS,172,1172,0,-31.0,31.0,8,1
+Stochastic,UCS,173,1173,0,-8.0,8.0,8,0
+Stochastic,UCS,174,1174,1,93.0,8.0,8,0
+Stochastic,UCS,175,1175,0,-8.0,8.0,8,0
+Stochastic,UCS,176,1176,0,-31.0,31.0,8,1
+Stochastic,UCS,177,1177,1,93.0,8.0,8,0
+Stochastic,UCS,178,1178,0,-31.0,31.0,8,1
+Stochastic,UCS,179,1179,1,93.0,8.0,8,0
+Stochastic,UCS,180,1180,0,-8.0,8.0,8,0
+Stochastic,UCS,181,1181,1,93.0,8.0,8,0
+Stochastic,UCS,182,1182,0,-27.0,27.0,8,1
+Stochastic,UCS,183,1183,1,93.0,8.0,8,0
+Stochastic,UCS,184,1184,0,-31.0,31.0,8,1
+Stochastic,UCS,185,1185,0,-8.0,8.0,8,0
+Stochastic,UCS,186,1186,0,-27.0,27.0,8,1
+Stochastic,UCS,187,1187,0,-8.0,8.0,8,0
+Stochastic,UCS,188,1188,0,-27.0,27.0,8,1
+Stochastic,UCS,189,1189,0,-31.0,31.0,8,1
+Stochastic,UCS,190,1190,1,93.0,8.0,8,0
+Stochastic,UCS,191,1191,0,-8.0,8.0,8,0
+Stochastic,UCS,192,1192,0,-8.0,8.0,8,0
+Stochastic,UCS,193,1193,1,93.0,8.0,8,0
+Stochastic,UCS,194,1194,0,-31.0,31.0,8,1
+Stochastic,UCS,195,1195,0,-12.0,12.0,8,0
+Stochastic,UCS,196,1196,0,-8.0,8.0,8,0
+Stochastic,UCS,197,1197,0,-8.0,8.0,8,0
+Stochastic,UCS,198,1198,0,-8.0,8.0,8,0
+Stochastic,UCS,199,1199,0,-12.0,12.0,8,0
+Stochastic,A*,0,1000,1,93.0,8.0,8,0
+Stochastic,A*,1,1001,0,-27.0,27.0,8,1
+Stochastic,A*,2,1002,1,93.0,8.0,8,0
+Stochastic,A*,3,1003,1,93.0,8.0,8,0
+Stochastic,A*,4,1004,0,-27.0,27.0,8,1
+Stochastic,A*,5,1005,0,-8.0,8.0,8,0
+Stochastic,A*,6,1006,1,93.0,8.0,8,0
+Stochastic,A*,7,1007,0,-8.0,8.0,8,0
+Stochastic,A*,8,1008,0,-8.0,8.0,8,0
+Stochastic,A*,9,1009,0,-27.0,27.0,8,1
+Stochastic,A*,10,1010,0,-12.0,12.0,8,0
+Stochastic,A*,11,1011,0,-8.0,8.0,8,0
+Stochastic,A*,12,1012,0,-27.0,27.0,8,1
+Stochastic,A*,13,1013,1,93.0,8.0,8,0
+Stochastic,A*,14,1014,0,-35.0,35.0,8,1
+Stochastic,A*,15,1015,1,93.0,8.0,8,0
+Stochastic,A*,16,1016,0,-8.0,8.0,8,0
+Stochastic,A*,17,1017,0,-31.0,31.0,8,1
+Stochastic,A*,18,1018,0,-8.0,8.0,8,0
+Stochastic,A*,19,1019,0,-27.0,27.0,8,1
+Stochastic,A*,20,1020,1,93.0,8.0,8,0
+Stochastic,A*,21,1021,1,70.0,31.0,8,1
+Stochastic,A*,22,1022,0,-31.0,31.0,8,1
+Stochastic,A*,23,1023,0,-31.0,31.0,8,1
+Stochastic,A*,24,1024,0,-46.0,46.0,8,2
+Stochastic,A*,25,1025,0,-31.0,31.0,8,1
+Stochastic,A*,26,1026,1,93.0,8.0,8,0
+Stochastic,A*,27,1027,0,-8.0,8.0,8,0
+Stochastic,A*,28,1028,0,-31.0,31.0,8,1
+Stochastic,A*,29,1029,0,-8.0,8.0,8,0
+Stochastic,A*,30,1030,0,-8.0,8.0,8,0
+Stochastic,A*,31,1031,0,-31.0,31.0,8,1
+Stochastic,A*,32,1032,0,-27.0,27.0,8,1
+Stochastic,A*,33,1033,0,-8.0,8.0,8,0
+Stochastic,A*,34,1034,0,-31.0,31.0,8,1
+Stochastic,A*,35,1035,0,-46.0,46.0,8,2
+Stochastic,A*,36,1036,0,-31.0,31.0,8,1
+Stochastic,A*,37,1037,0,-8.0,8.0,8,0
+Stochastic,A*,38,1038,0,-8.0,8.0,8,0
+Stochastic,A*,39,1039,0,-8.0,8.0,8,0
+Stochastic,A*,40,1040,0,-8.0,8.0,8,0
+Stochastic,A*,41,1041,0,-8.0,8.0,8,0
+Stochastic,A*,42,1042,1,93.0,8.0,8,0
+Stochastic,A*,43,1043,0,-27.0,27.0,8,1
+Stochastic,A*,44,1044,0,-12.0,12.0,8,0
+Stochastic,A*,45,1045,0,-31.0,31.0,8,1
+Stochastic,A*,46,1046,0,-31.0,31.0,8,1
+Stochastic,A*,47,1047,1,93.0,8.0,8,0
+Stochastic,A*,48,1048,0,-31.0,31.0,8,1
+Stochastic,A*,49,1049,0,-8.0,8.0,8,0
+Stochastic,A*,50,1050,0,-31.0,31.0,8,1
+Stochastic,A*,51,1051,0,-8.0,8.0,8,0
+Stochastic,A*,52,1052,0,-31.0,31.0,8,1
+Stochastic,A*,53,1053,0,-8.0,8.0,8,0
+Stochastic,A*,54,1054,0,-16.0,16.0,8,0
+Stochastic,A*,55,1055,1,93.0,8.0,8,0
+Stochastic,A*,56,1056,0,-31.0,31.0,8,1
+Stochastic,A*,57,1057,0,-8.0,8.0,8,0
+Stochastic,A*,58,1058,0,-27.0,27.0,8,1
+Stochastic,A*,59,1059,0,-8.0,8.0,8,0
+Stochastic,A*,60,1060,0,-27.0,27.0,8,1
+Stochastic,A*,61,1061,1,93.0,8.0,8,0
+Stochastic,A*,62,1062,0,-8.0,8.0,8,0
+Stochastic,A*,63,1063,0,-12.0,12.0,8,0
+Stochastic,A*,64,1064,1,93.0,8.0,8,0
+Stochastic,A*,65,1065,0,-8.0,8.0,8,0
+Stochastic,A*,66,1066,1,93.0,8.0,8,0
+Stochastic,A*,67,1067,0,-8.0,8.0,8,0
+Stochastic,A*,68,1068,0,-31.0,31.0,8,1
+Stochastic,A*,69,1069,0,-8.0,8.0,8,0
+Stochastic,A*,70,1070,0,-31.0,31.0,8,1
+Stochastic,A*,71,1071,0,-31.0,31.0,8,1
+Stochastic,A*,72,1072,0,-31.0,31.0,8,1
+Stochastic,A*,73,1073,0,-31.0,31.0,8,1
+Stochastic,A*,74,1074,0,-31.0,31.0,8,1
+Stochastic,A*,75,1075,0,-31.0,31.0,8,1
+Stochastic,A*,76,1076,0,-31.0,31.0,8,1
+Stochastic,A*,77,1077,0,-31.0,31.0,8,1
+Stochastic,A*,78,1078,0,-31.0,31.0,8,1
+Stochastic,A*,79,1079,0,-31.0,31.0,8,1
+Stochastic,A*,80,1080,0,-8.0,8.0,8,0
+Stochastic,A*,81,1081,0,-8.0,8.0,8,0
+Stochastic,A*,82,1082,0,-8.0,8.0,8,0
+Stochastic,A*,83,1083,0,-31.0,31.0,8,1
+Stochastic,A*,84,1084,0,-31.0,31.0,8,1
+Stochastic,A*,85,1085,0,-31.0,31.0,8,1
+Stochastic,A*,86,1086,0,-31.0,31.0,8,1
+Stochastic,A*,87,1087,0,-27.0,27.0,8,1
+Stochastic,A*,88,1088,0,-27.0,27.0,8,1
+Stochastic,A*,89,1089,0,-27.0,27.0,8,1
+Stochastic,A*,90,1090,0,-8.0,8.0,8,0
+Stochastic,A*,91,1091,0,-8.0,8.0,8,0
+Stochastic,A*,92,1092,0,-46.0,46.0,8,2
+Stochastic,A*,93,1093,0,-27.0,27.0,8,1
+Stochastic,A*,94,1094,0,-27.0,27.0,8,1
+Stochastic,A*,95,1095,0,-8.0,8.0,8,0
+Stochastic,A*,96,1096,0,-31.0,31.0,8,1
+Stochastic,A*,97,1097,0,-8.0,8.0,8,0
+Stochastic,A*,98,1098,0,-31.0,31.0,8,1
+Stochastic,A*,99,1099,0,-8.0,8.0,8,0
+Stochastic,A*,100,1100,1,93.0,8.0,8,0
+Stochastic,A*,101,1101,0,-8.0,8.0,8,0
+Stochastic,A*,102,1102,0,-31.0,31.0,8,1
+Stochastic,A*,103,1103,0,-27.0,27.0,8,1
+Stochastic,A*,104,1104,0,-8.0,8.0,8,0
+Stochastic,A*,105,1105,1,93.0,8.0,8,0
+Stochastic,A*,106,1106,0,-8.0,8.0,8,0
+Stochastic,A*,107,1107,0,-46.0,46.0,8,2
+Stochastic,A*,108,1108,1,93.0,8.0,8,0
+Stochastic,A*,109,1109,0,-8.0,8.0,8,0
+Stochastic,A*,110,1110,0,-8.0,8.0,8,0
+Stochastic,A*,111,1111,0,-31.0,31.0,8,1
+Stochastic,A*,112,1112,0,-12.0,12.0,8,0
+Stochastic,A*,113,1113,0,-8.0,8.0,8,0
+Stochastic,A*,114,1114,1,93.0,8.0,8,0
+Stochastic,A*,115,1115,0,-8.0,8.0,8,0
+Stochastic,A*,116,1116,0,-31.0,31.0,8,1
+Stochastic,A*,117,1117,1,93.0,8.0,8,0
+Stochastic,A*,118,1118,0,-31.0,31.0,8,1
+Stochastic,A*,119,1119,0,-31.0,31.0,8,1
+Stochastic,A*,120,1120,0,-8.0,8.0,8,0
+Stochastic,A*,121,1121,0,-31.0,31.0,8,1
+Stochastic,A*,122,1122,0,-8.0,8.0,8,0
+Stochastic,A*,123,1123,1,93.0,8.0,8,0
+Stochastic,A*,124,1124,1,93.0,8.0,8,0
+Stochastic,A*,125,1125,0,-8.0,8.0,8,0
+Stochastic,A*,126,1126,1,93.0,8.0,8,0
+Stochastic,A*,127,1127,0,-31.0,31.0,8,1
+Stochastic,A*,128,1128,0,-31.0,31.0,8,1
+Stochastic,A*,129,1129,0,-12.0,12.0,8,0
+Stochastic,A*,130,1130,0,-8.0,8.0,8,0
+Stochastic,A*,131,1131,0,-8.0,8.0,8,0
+Stochastic,A*,132,1132,0,-27.0,27.0,8,1
+Stochastic,A*,133,1133,0,-31.0,31.0,8,1
+Stochastic,A*,134,1134,0,-8.0,8.0,8,0
+Stochastic,A*,135,1135,0,-27.0,27.0,8,1
+Stochastic,A*,136,1136,0,-8.0,8.0,8,0
+Stochastic,A*,137,1137,0,-31.0,31.0,8,1
+Stochastic,A*,138,1138,0,-8.0,8.0,8,0
+Stochastic,A*,139,1139,0,-54.0,54.0,8,2
+Stochastic,A*,140,1140,0,-8.0,8.0,8,0
+Stochastic,A*,141,1141,0,-31.0,31.0,8,1
+Stochastic,A*,142,1142,1,93.0,8.0,8,0
+Stochastic,A*,143,1143,0,-31.0,31.0,8,1
+Stochastic,A*,144,1144,0,-12.0,12.0,8,0
+Stochastic,A*,145,1145,0,-8.0,8.0,8,0
+Stochastic,A*,146,1146,0,-8.0,8.0,8,0
+Stochastic,A*,147,1147,1,93.0,8.0,8,0
+Stochastic,A*,148,1148,0,-8.0,8.0,8,0
+Stochastic,A*,149,1149,0,-8.0,8.0,8,0
+Stochastic,A*,150,1150,0,-50.0,50.0,8,2
+Stochastic,A*,151,1151,0,-8.0,8.0,8,0
+Stochastic,A*,152,1152,1,93.0,8.0,8,0
+Stochastic,A*,153,1153,0,-27.0,27.0,8,1
+Stochastic,A*,154,1154,0,-8.0,8.0,8,0
+Stochastic,A*,155,1155,0,-12.0,12.0,8,0
+Stochastic,A*,156,1156,0,-31.0,31.0,8,1
+Stochastic,A*,157,1157,0,-12.0,12.0,8,0
+Stochastic,A*,158,1158,0,-27.0,27.0,8,1
+Stochastic,A*,159,1159,0,-31.0,31.0,8,1
+Stochastic,A*,160,1160,0,-31.0,31.0,8,1
+Stochastic,A*,161,1161,0,-8.0,8.0,8,0
+Stochastic,A*,162,1162,0,-27.0,27.0,8,1
+Stochastic,A*,163,1163,0,-31.0,31.0,8,1
+Stochastic,A*,164,1164,0,-31.0,31.0,8,1
+Stochastic,A*,165,1165,0,-31.0,31.0,8,1
+Stochastic,A*,166,1166,0,-8.0,8.0,8,0
+Stochastic,A*,167,1167,0,-27.0,27.0,8,1
+Stochastic,A*,168,1168,0,-31.0,31.0,8,1
+Stochastic,A*,169,1169,0,-31.0,31.0,8,1
+Stochastic,A*,170,1170,0,-8.0,8.0,8,0
+Stochastic,A*,171,1171,0,-8.0,8.0,8,0
+Stochastic,A*,172,1172,0,-31.0,31.0,8,1
+Stochastic,A*,173,1173,0,-8.0,8.0,8,0
+Stochastic,A*,174,1174,1,93.0,8.0,8,0
+Stochastic,A*,175,1175,0,-8.0,8.0,8,0
+Stochastic,A*,176,1176,0,-31.0,31.0,8,1
+Stochastic,A*,177,1177,1,93.0,8.0,8,0
+Stochastic,A*,178,1178,0,-31.0,31.0,8,1
+Stochastic,A*,179,1179,1,93.0,8.0,8,0
+Stochastic,A*,180,1180,0,-8.0,8.0,8,0
+Stochastic,A*,181,1181,1,93.0,8.0,8,0
+Stochastic,A*,182,1182,0,-27.0,27.0,8,1
+Stochastic,A*,183,1183,1,93.0,8.0,8,0
+Stochastic,A*,184,1184,0,-31.0,31.0,8,1
+Stochastic,A*,185,1185,0,-8.0,8.0,8,0
+Stochastic,A*,186,1186,0,-27.0,27.0,8,1
+Stochastic,A*,187,1187,0,-8.0,8.0,8,0
+Stochastic,A*,188,1188,0,-27.0,27.0,8,1
+Stochastic,A*,189,1189,0,-31.0,31.0,8,1
+Stochastic,A*,190,1190,1,93.0,8.0,8,0
+Stochastic,A*,191,1191,0,-8.0,8.0,8,0
+Stochastic,A*,192,1192,0,-8.0,8.0,8,0
+Stochastic,A*,193,1193,1,93.0,8.0,8,0
+Stochastic,A*,194,1194,0,-31.0,31.0,8,1
+Stochastic,A*,195,1195,0,-12.0,12.0,8,0
+Stochastic,A*,196,1196,0,-8.0,8.0,8,0
+Stochastic,A*,197,1197,0,-8.0,8.0,8,0
+Stochastic,A*,198,1198,0,-8.0,8.0,8,0
+Stochastic,A*,199,1199,0,-12.0,12.0,8,0
+Stochastic,Value Iteration,0,1000,1,93.0,8.0,8,0
+Stochastic,Value Iteration,1,1001,1,92.0,9.0,9,0
+Stochastic,Value Iteration,2,1002,1,93.0,8.0,8,0
+Stochastic,Value Iteration,3,1003,1,93.0,8.0,8,0
+Stochastic,Value Iteration,4,1004,1,71.0,30.0,11,1
+Stochastic,Value Iteration,5,1005,1,72.0,29.0,10,1
+Stochastic,Value Iteration,6,1006,1,93.0,8.0,8,0
+Stochastic,Value Iteration,7,1007,1,89.0,12.0,12,0
+Stochastic,Value Iteration,8,1008,1,67.0,34.0,11,1
+Stochastic,Value Iteration,9,1009,1,91.0,10.0,10,0
+Stochastic,Value Iteration,10,1010,1,68.0,33.0,10,1
+Stochastic,Value Iteration,11,1011,1,91.0,10.0,10,0
+Stochastic,Value Iteration,12,1012,1,91.0,10.0,10,0
+Stochastic,Value Iteration,13,1013,1,93.0,8.0,8,0
+Stochastic,Value Iteration,14,1014,1,89.0,12.0,12,0
+Stochastic,Value Iteration,15,1015,1,93.0,8.0,8,0
+Stochastic,Value Iteration,16,1016,1,92.0,9.0,9,0
+Stochastic,Value Iteration,17,1017,1,90.0,11.0,11,0
+Stochastic,Value Iteration,18,1018,1,89.0,12.0,12,0
+Stochastic,Value Iteration,19,1019,1,92.0,9.0,9,0
+Stochastic,Value Iteration,20,1020,1,93.0,8.0,8,0
+Stochastic,Value Iteration,21,1021,1,88.0,13.0,9,0
+Stochastic,Value Iteration,22,1022,1,92.0,9.0,9,0
+Stochastic,Value Iteration,23,1023,1,89.0,12.0,12,0
+Stochastic,Value Iteration,24,1024,1,47.0,54.0,16,2
+Stochastic,Value Iteration,25,1025,1,92.0,9.0,9,0
+Stochastic,Value Iteration,26,1026,1,93.0,8.0,8,0
+Stochastic,Value Iteration,27,1027,1,90.0,11.0,11,0
+Stochastic,Value Iteration,28,1028,1,90.0,11.0,11,0
+Stochastic,Value Iteration,29,1029,1,88.0,13.0,13,0
+Stochastic,Value Iteration,30,1030,1,87.0,14.0,10,0
+Stochastic,Value Iteration,31,1031,1,91.0,10.0,10,0
+Stochastic,Value Iteration,32,1032,1,91.0,10.0,10,0
+Stochastic,Value Iteration,33,1033,1,88.0,13.0,13,0
+Stochastic,Value Iteration,34,1034,1,87.0,14.0,10,0
+Stochastic,Value Iteration,35,1035,1,72.0,29.0,10,1
+Stochastic,Value Iteration,36,1036,1,92.0,9.0,9,0
+Stochastic,Value Iteration,37,1037,1,67.0,34.0,15,1
+Stochastic,Value Iteration,38,1038,1,91.0,10.0,10,0
+Stochastic,Value Iteration,39,1039,1,90.0,11.0,11,0
+Stochastic,Value Iteration,40,1040,1,89.0,12.0,12,0
+Stochastic,Value Iteration,41,1041,1,88.0,13.0,13,0
+Stochastic,Value Iteration,42,1042,1,93.0,8.0,8,0
+Stochastic,Value Iteration,43,1043,1,90.0,11.0,11,0
+Stochastic,Value Iteration,44,1044,1,88.0,13.0,9,0
+Stochastic,Value Iteration,45,1045,1,92.0,9.0,9,0
+Stochastic,Value Iteration,46,1046,1,88.0,13.0,13,0
+Stochastic,Value Iteration,47,1047,1,93.0,8.0,8,0
+Stochastic,Value Iteration,48,1048,1,89.0,12.0,8,0
+Stochastic,Value Iteration,49,1049,1,92.0,9.0,9,0
+Stochastic,Value Iteration,50,1050,1,88.0,13.0,9,0
+Stochastic,Value Iteration,51,1051,1,91.0,10.0,10,0
+Stochastic,Value Iteration,52,1052,1,72.0,29.0,10,1
+Stochastic,Value Iteration,53,1053,1,87.0,14.0,14,0
+Stochastic,Value Iteration,54,1054,1,71.0,30.0,11,1
+Stochastic,Value Iteration,55,1055,1,93.0,8.0,8,0
+Stochastic,Value Iteration,56,1056,1,92.0,9.0,9,0
+Stochastic,Value Iteration,57,1057,1,92.0,9.0,9,0
+Stochastic,Value Iteration,58,1058,1,72.0,29.0,10,1
+Stochastic,Value Iteration,59,1059,1,92.0,9.0,9,0
+Stochastic,Value Iteration,60,1060,1,87.0,14.0,14,0
+Stochastic,Value Iteration,61,1061,1,93.0,8.0,8,0
+Stochastic,Value Iteration,62,1062,1,91.0,10.0,10,0
+Stochastic,Value Iteration,63,1063,1,66.0,35.0,16,1
+Stochastic,Value Iteration,64,1064,1,93.0,8.0,8,0
+Stochastic,Value Iteration,65,1065,1,68.0,33.0,14,1
+Stochastic,Value Iteration,66,1066,1,93.0,8.0,8,0
+Stochastic,Value Iteration,67,1067,1,87.0,14.0,14,0
+Stochastic,Value Iteration,68,1068,1,90.0,11.0,11,0
+Stochastic,Value Iteration,69,1069,1,89.0,12.0,12,0
+Stochastic,Value Iteration,70,1070,1,89.0,12.0,12,0
+Stochastic,Value Iteration,71,1071,1,59.0,42.0,15,1
+Stochastic,Value Iteration,72,1072,1,91.0,10.0,10,0
+Stochastic,Value Iteration,73,1073,1,92.0,9.0,9,0
+Stochastic,Value Iteration,74,1074,1,90.0,11.0,11,0
+Stochastic,Value Iteration,75,1075,1,92.0,9.0,9,0
+Stochastic,Value Iteration,76,1076,1,91.0,10.0,10,0
+Stochastic,Value Iteration,77,1077,1,69.0,32.0,13,1
+Stochastic,Value Iteration,78,1078,1,92.0,9.0,9,0
+Stochastic,Value Iteration,79,1079,1,69.0,32.0,13,1
+Stochastic,Value Iteration,80,1080,1,82.0,19.0,15,0
+Stochastic,Value Iteration,81,1081,1,71.0,30.0,11,1
+Stochastic,Value Iteration,82,1082,1,89.0,12.0,12,0
+Stochastic,Value Iteration,83,1083,1,92.0,9.0,9,0
+Stochastic,Value Iteration,84,1084,1,92.0,9.0,9,0
+Stochastic,Value Iteration,85,1085,1,90.0,11.0,11,0
+Stochastic,Value Iteration,86,1086,1,82.0,19.0,11,0
+Stochastic,Value Iteration,87,1087,1,71.0,30.0,11,1
+Stochastic,Value Iteration,88,1088,1,48.0,53.0,15,2
+Stochastic,Value Iteration,89,1089,1,87.0,14.0,14,0
+Stochastic,Value Iteration,90,1090,1,91.0,10.0,10,0
+Stochastic,Value Iteration,91,1091,1,90.0,11.0,11,0
+Stochastic,Value Iteration,92,1092,1,48.0,53.0,15,2
+Stochastic,Value Iteration,93,1093,1,70.0,31.0,12,1
+Stochastic,Value Iteration,94,1094,1,92.0,9.0,9,0
+Stochastic,Value Iteration,95,1095,1,92.0,9.0,9,0
+Stochastic,Value Iteration,96,1096,1,68.0,33.0,14,1
+Stochastic,Value Iteration,97,1097,1,92.0,9.0,9,0
+Stochastic,Value Iteration,98,1098,1,66.0,35.0,12,1
+Stochastic,Value Iteration,99,1099,1,92.0,9.0,9,0
+Stochastic,Value Iteration,100,1100,1,93.0,8.0,8,0
+Stochastic,Value Iteration,101,1101,1,87.0,14.0,14,0
+Stochastic,Value Iteration,102,1102,1,91.0,10.0,10,0
+Stochastic,Value Iteration,103,1103,1,67.0,34.0,15,1
+Stochastic,Value Iteration,104,1104,1,92.0,9.0,9,0
+Stochastic,Value Iteration,105,1105,1,93.0,8.0,8,0
+Stochastic,Value Iteration,106,1106,1,83.0,18.0,18,0
+Stochastic,Value Iteration,107,1107,1,68.0,33.0,14,1
+Stochastic,Value Iteration,108,1108,1,93.0,8.0,8,0
+Stochastic,Value Iteration,109,1109,1,91.0,10.0,10,0
+Stochastic,Value Iteration,110,1110,1,92.0,9.0,9,0
+Stochastic,Value Iteration,111,1111,1,92.0,9.0,9,0
+Stochastic,Value Iteration,112,1112,1,90.0,11.0,11,0
+Stochastic,Value Iteration,113,1113,1,91.0,10.0,10,0
+Stochastic,Value Iteration,114,1114,1,93.0,8.0,8,0
+Stochastic,Value Iteration,115,1115,1,91.0,10.0,10,0
+Stochastic,Value Iteration,116,1116,1,64.0,37.0,14,1
+Stochastic,Value Iteration,117,1117,1,93.0,8.0,8,0
+Stochastic,Value Iteration,118,1118,1,92.0,9.0,9,0
+Stochastic,Value Iteration,119,1119,1,86.0,15.0,11,0
+Stochastic,Value Iteration,120,1120,1,92.0,9.0,9,0
+Stochastic,Value Iteration,121,1121,1,68.0,33.0,10,1
+Stochastic,Value Iteration,122,1122,1,90.0,11.0,11,0
+Stochastic,Value Iteration,123,1123,1,93.0,8.0,8,0
+Stochastic,Value Iteration,124,1124,1,93.0,8.0,8,0
+Stochastic,Value Iteration,125,1125,1,89.0,12.0,12,0
+Stochastic,Value Iteration,126,1126,1,93.0,8.0,8,0
+Stochastic,Value Iteration,127,1127,1,92.0,9.0,9,0
+Stochastic,Value Iteration,128,1128,1,92.0,9.0,9,0
+Stochastic,Value Iteration,129,1129,1,89.0,12.0,12,0
+Stochastic,Value Iteration,130,1130,1,91.0,10.0,10,0
+Stochastic,Value Iteration,131,1131,1,90.0,11.0,11,0
+Stochastic,Value Iteration,132,1132,1,74.0,27.0,8,1
+Stochastic,Value Iteration,133,1133,1,44.0,57.0,19,2
+Stochastic,Value Iteration,134,1134,1,92.0,9.0,9,0
+Stochastic,Value Iteration,135,1135,1,91.0,10.0,10,0
+Stochastic,Value Iteration,136,1136,1,90.0,11.0,11,0
+Stochastic,Value Iteration,137,1137,1,91.0,10.0,10,0
+Stochastic,Value Iteration,138,1138,1,48.0,53.0,15,2
+Stochastic,Value Iteration,139,1139,1,39.0,62.0,16,2
+Stochastic,Value Iteration,140,1140,1,92.0,9.0,9,0
+Stochastic,Value Iteration,141,1141,1,91.0,10.0,10,0
+Stochastic,Value Iteration,142,1142,1,93.0,8.0,8,0
+Stochastic,Value Iteration,143,1143,1,92.0,9.0,9,0
+Stochastic,Value Iteration,144,1144,1,68.0,33.0,14,1
+Stochastic,Value Iteration,145,1145,1,92.0,9.0,9,0
+Stochastic,Value Iteration,146,1146,1,91.0,10.0,10,0
+Stochastic,Value Iteration,147,1147,1,93.0,8.0,8,0
+Stochastic,Value Iteration,148,1148,1,85.0,16.0,12,0
+Stochastic,Value Iteration,149,1149,1,88.0,13.0,13,0
+Stochastic,Value Iteration,150,1150,1,66.0,35.0,12,1
+Stochastic,Value Iteration,151,1151,1,92.0,9.0,9,0
+Stochastic,Value Iteration,152,1152,1,93.0,8.0,8,0
+Stochastic,Value Iteration,153,1153,1,86.0,15.0,15,0
+Stochastic,Value Iteration,154,1154,1,71.0,30.0,11,1
+Stochastic,Value Iteration,155,1155,1,79.0,22.0,14,0
+Stochastic,Value Iteration,156,1156,1,90.0,11.0,11,0
+Stochastic,Value Iteration,157,1157,1,71.0,30.0,11,1
+Stochastic,Value Iteration,158,1158,1,69.0,32.0,13,1
+Stochastic,Value Iteration,159,1159,1,91.0,10.0,10,0
+Stochastic,Value Iteration,160,1160,1,91.0,10.0,10,0
+Stochastic,Value Iteration,161,1161,1,88.0,13.0,13,0
+Stochastic,Value Iteration,162,1162,1,91.0,10.0,10,0
+Stochastic,Value Iteration,163,1163,1,90.0,11.0,11,0
+Stochastic,Value Iteration,164,1164,1,90.0,11.0,11,0
+Stochastic,Value Iteration,165,1165,1,89.0,12.0,8,0
+Stochastic,Value Iteration,166,1166,1,73.0,28.0,9,1
+Stochastic,Value Iteration,167,1167,1,70.0,31.0,12,1
+Stochastic,Value Iteration,168,1168,1,64.0,37.0,18,1
+Stochastic,Value Iteration,169,1169,1,89.0,12.0,12,0
+Stochastic,Value Iteration,170,1170,1,91.0,10.0,10,0
+Stochastic,Value Iteration,171,1171,1,91.0,10.0,10,0
+Stochastic,Value Iteration,172,1172,1,92.0,9.0,9,0
+Stochastic,Value Iteration,173,1173,1,91.0,10.0,10,0
+Stochastic,Value Iteration,174,1174,1,93.0,8.0,8,0
+Stochastic,Value Iteration,175,1175,1,92.0,9.0,9,0
+Stochastic,Value Iteration,176,1176,1,92.0,9.0,9,0
+Stochastic,Value Iteration,177,1177,1,93.0,8.0,8,0
+Stochastic,Value Iteration,178,1178,1,89.0,12.0,8,0
+Stochastic,Value Iteration,179,1179,1,93.0,8.0,8,0
+Stochastic,Value Iteration,180,1180,1,68.0,33.0,14,1
+Stochastic,Value Iteration,181,1181,1,93.0,8.0,8,0
+Stochastic,Value Iteration,182,1182,1,68.0,33.0,14,1
+Stochastic,Value Iteration,183,1183,1,93.0,8.0,8,0
+Stochastic,Value Iteration,184,1184,1,64.0,37.0,14,1
+Stochastic,Value Iteration,185,1185,1,92.0,9.0,9,0
+Stochastic,Value Iteration,186,1186,1,91.0,10.0,10,0
+Stochastic,Value Iteration,187,1187,1,68.0,33.0,14,1
+Stochastic,Value Iteration,188,1188,1,91.0,10.0,10,0
+Stochastic,Value Iteration,189,1189,1,90.0,11.0,11,0
+Stochastic,Value Iteration,190,1190,1,93.0,8.0,8,0
+Stochastic,Value Iteration,191,1191,1,92.0,9.0,9,0
+Stochastic,Value Iteration,192,1192,1,68.0,33.0,14,1
+Stochastic,Value Iteration,193,1193,1,93.0,8.0,8,0
+Stochastic,Value Iteration,194,1194,1,89.0,12.0,8,0
+Stochastic,Value Iteration,195,1195,1,47.0,54.0,16,2
+Stochastic,Value Iteration,196,1196,1,90.0,11.0,11,0
+Stochastic,Value Iteration,197,1197,1,92.0,9.0,9,0
+Stochastic,Value Iteration,198,1198,1,92.0,9.0,9,0
+Stochastic,Value Iteration,199,1199,1,88.0,13.0,9,0
+Stochastic,Q-Learning,0,1000,1,93.0,8.0,8,0
+Stochastic,Q-Learning,1,1001,1,92.0,9.0,9,0
+Stochastic,Q-Learning,2,1002,1,93.0,8.0,8,0
+Stochastic,Q-Learning,3,1003,1,93.0,8.0,8,0
+Stochastic,Q-Learning,4,1004,1,71.0,30.0,11,1
+Stochastic,Q-Learning,5,1005,1,72.0,29.0,10,1
+Stochastic,Q-Learning,6,1006,1,93.0,8.0,8,0
+Stochastic,Q-Learning,7,1007,1,89.0,12.0,12,0
+Stochastic,Q-Learning,8,1008,1,63.0,38.0,11,1
+Stochastic,Q-Learning,9,1009,1,91.0,10.0,10,0
+Stochastic,Q-Learning,10,1010,1,64.0,37.0,10,1
+Stochastic,Q-Learning,11,1011,1,91.0,10.0,10,0
+Stochastic,Q-Learning,12,1012,1,91.0,10.0,10,0
+Stochastic,Q-Learning,13,1013,1,93.0,8.0,8,0
+Stochastic,Q-Learning,14,1014,1,89.0,12.0,12,0
+Stochastic,Q-Learning,15,1015,1,93.0,8.0,8,0
+Stochastic,Q-Learning,16,1016,1,92.0,9.0,9,0
+Stochastic,Q-Learning,17,1017,1,90.0,11.0,11,0
+Stochastic,Q-Learning,18,1018,1,89.0,12.0,12,0
+Stochastic,Q-Learning,19,1019,1,92.0,9.0,9,0
+Stochastic,Q-Learning,20,1020,1,93.0,8.0,8,0
+Stochastic,Q-Learning,21,1021,1,88.0,13.0,9,0
+Stochastic,Q-Learning,22,1022,1,92.0,9.0,9,0
+Stochastic,Q-Learning,23,1023,1,89.0,12.0,12,0
+Stochastic,Q-Learning,24,1024,1,43.0,58.0,16,2
+Stochastic,Q-Learning,25,1025,1,92.0,9.0,9,0
+Stochastic,Q-Learning,26,1026,1,93.0,8.0,8,0
+Stochastic,Q-Learning,27,1027,1,90.0,11.0,11,0
+Stochastic,Q-Learning,28,1028,1,90.0,11.0,11,0
+Stochastic,Q-Learning,29,1029,1,88.0,13.0,13,0
+Stochastic,Q-Learning,30,1030,1,87.0,14.0,10,0
+Stochastic,Q-Learning,31,1031,1,91.0,10.0,10,0
+Stochastic,Q-Learning,32,1032,1,91.0,10.0,10,0
+Stochastic,Q-Learning,33,1033,1,88.0,13.0,13,0
+Stochastic,Q-Learning,34,1034,1,87.0,14.0,10,0
+Stochastic,Q-Learning,35,1035,1,72.0,29.0,10,1
+Stochastic,Q-Learning,36,1036,1,92.0,9.0,9,0
+Stochastic,Q-Learning,37,1037,1,67.0,34.0,15,1
+Stochastic,Q-Learning,38,1038,1,91.0,10.0,10,0
+Stochastic,Q-Learning,39,1039,1,90.0,11.0,11,0
+Stochastic,Q-Learning,40,1040,1,89.0,12.0,12,0
+Stochastic,Q-Learning,41,1041,1,88.0,13.0,13,0
+Stochastic,Q-Learning,42,1042,1,93.0,8.0,8,0
+Stochastic,Q-Learning,43,1043,1,90.0,11.0,11,0
+Stochastic,Q-Learning,44,1044,1,88.0,13.0,9,0
+Stochastic,Q-Learning,45,1045,1,92.0,9.0,9,0
+Stochastic,Q-Learning,46,1046,1,88.0,13.0,13,0
+Stochastic,Q-Learning,47,1047,1,93.0,8.0,8,0
+Stochastic,Q-Learning,48,1048,1,89.0,12.0,8,0
+Stochastic,Q-Learning,49,1049,1,92.0,9.0,9,0
+Stochastic,Q-Learning,50,1050,1,88.0,13.0,9,0
+Stochastic,Q-Learning,51,1051,1,91.0,10.0,10,0
+Stochastic,Q-Learning,52,1052,1,68.0,33.0,10,1
+Stochastic,Q-Learning,53,1053,1,87.0,14.0,14,0
+Stochastic,Q-Learning,54,1054,1,71.0,30.0,11,1
+Stochastic,Q-Learning,55,1055,1,93.0,8.0,8,0
+Stochastic,Q-Learning,56,1056,1,92.0,9.0,9,0
+Stochastic,Q-Learning,57,1057,1,92.0,9.0,9,0
+Stochastic,Q-Learning,58,1058,1,72.0,29.0,10,1
+Stochastic,Q-Learning,59,1059,1,92.0,9.0,9,0
+Stochastic,Q-Learning,60,1060,1,87.0,14.0,14,0
+Stochastic,Q-Learning,61,1061,1,93.0,8.0,8,0
+Stochastic,Q-Learning,62,1062,1,91.0,10.0,10,0
+Stochastic,Q-Learning,63,1063,1,66.0,35.0,16,1
+Stochastic,Q-Learning,64,1064,1,93.0,8.0,8,0
+Stochastic,Q-Learning,65,1065,1,68.0,33.0,14,1
+Stochastic,Q-Learning,66,1066,1,93.0,8.0,8,0
+Stochastic,Q-Learning,67,1067,1,87.0,14.0,14,0
+Stochastic,Q-Learning,68,1068,1,90.0,11.0,11,0
+Stochastic,Q-Learning,69,1069,1,89.0,12.0,12,0
+Stochastic,Q-Learning,70,1070,1,89.0,12.0,12,0
+Stochastic,Q-Learning,71,1071,1,59.0,42.0,15,1
+Stochastic,Q-Learning,72,1072,1,91.0,10.0,10,0
+Stochastic,Q-Learning,73,1073,1,92.0,9.0,9,0
+Stochastic,Q-Learning,74,1074,1,90.0,11.0,11,0
+Stochastic,Q-Learning,75,1075,1,92.0,9.0,9,0
+Stochastic,Q-Learning,76,1076,1,91.0,10.0,10,0
+Stochastic,Q-Learning,77,1077,1,69.0,32.0,13,1
+Stochastic,Q-Learning,78,1078,1,92.0,9.0,9,0
+Stochastic,Q-Learning,79,1079,1,69.0,32.0,13,1
+Stochastic,Q-Learning,80,1080,1,82.0,19.0,15,0
+Stochastic,Q-Learning,81,1081,1,71.0,30.0,11,1
+Stochastic,Q-Learning,82,1082,1,89.0,12.0,12,0
+Stochastic,Q-Learning,83,1083,1,92.0,9.0,9,0
+Stochastic,Q-Learning,84,1084,1,92.0,9.0,9,0
+Stochastic,Q-Learning,85,1085,1,90.0,11.0,11,0
+Stochastic,Q-Learning,86,1086,1,82.0,19.0,11,0
+Stochastic,Q-Learning,87,1087,1,71.0,30.0,11,1
+Stochastic,Q-Learning,88,1088,1,48.0,53.0,15,2
+Stochastic,Q-Learning,89,1089,1,87.0,14.0,14,0
+Stochastic,Q-Learning,90,1090,1,91.0,10.0,10,0
+Stochastic,Q-Learning,91,1091,1,90.0,11.0,11,0
+Stochastic,Q-Learning,92,1092,1,48.0,53.0,15,2
+Stochastic,Q-Learning,93,1093,1,70.0,31.0,12,1
+Stochastic,Q-Learning,94,1094,1,92.0,9.0,9,0
+Stochastic,Q-Learning,95,1095,1,92.0,9.0,9,0
+Stochastic,Q-Learning,96,1096,1,68.0,33.0,14,1
+Stochastic,Q-Learning,97,1097,1,92.0,9.0,9,0
+Stochastic,Q-Learning,98,1098,1,66.0,35.0,12,1
+Stochastic,Q-Learning,99,1099,1,92.0,9.0,9,0
+Stochastic,Q-Learning,100,1100,1,93.0,8.0,8,0
+Stochastic,Q-Learning,101,1101,1,87.0,14.0,14,0
+Stochastic,Q-Learning,102,1102,1,91.0,10.0,10,0
+Stochastic,Q-Learning,103,1103,1,63.0,38.0,15,1
+Stochastic,Q-Learning,104,1104,1,92.0,9.0,9,0
+Stochastic,Q-Learning,105,1105,1,93.0,8.0,8,0
+Stochastic,Q-Learning,106,1106,1,83.0,18.0,18,0
+Stochastic,Q-Learning,107,1107,1,68.0,33.0,14,1
+Stochastic,Q-Learning,108,1108,1,93.0,8.0,8,0
+Stochastic,Q-Learning,109,1109,1,91.0,10.0,10,0
+Stochastic,Q-Learning,110,1110,1,92.0,9.0,9,0
+Stochastic,Q-Learning,111,1111,1,92.0,9.0,9,0
+Stochastic,Q-Learning,112,1112,1,90.0,11.0,11,0
+Stochastic,Q-Learning,113,1113,1,91.0,10.0,10,0
+Stochastic,Q-Learning,114,1114,1,93.0,8.0,8,0
+Stochastic,Q-Learning,115,1115,1,91.0,10.0,10,0
+Stochastic,Q-Learning,116,1116,1,60.0,41.0,14,1
+Stochastic,Q-Learning,117,1117,1,93.0,8.0,8,0
+Stochastic,Q-Learning,118,1118,1,92.0,9.0,9,0
+Stochastic,Q-Learning,119,1119,1,86.0,15.0,11,0
+Stochastic,Q-Learning,120,1120,1,92.0,9.0,9,0
+Stochastic,Q-Learning,121,1121,1,68.0,33.0,10,1
+Stochastic,Q-Learning,122,1122,1,90.0,11.0,11,0
+Stochastic,Q-Learning,123,1123,1,93.0,8.0,8,0
+Stochastic,Q-Learning,124,1124,1,93.0,8.0,8,0
+Stochastic,Q-Learning,125,1125,1,89.0,12.0,12,0
+Stochastic,Q-Learning,126,1126,1,93.0,8.0,8,0
+Stochastic,Q-Learning,127,1127,1,92.0,9.0,9,0
+Stochastic,Q-Learning,128,1128,1,92.0,9.0,9,0
+Stochastic,Q-Learning,129,1129,1,89.0,12.0,12,0
+Stochastic,Q-Learning,130,1130,1,91.0,10.0,10,0
+Stochastic,Q-Learning,131,1131,1,90.0,11.0,11,0
+Stochastic,Q-Learning,132,1132,1,74.0,27.0,8,1
+Stochastic,Q-Learning,133,1133,1,44.0,57.0,19,2
+Stochastic,Q-Learning,134,1134,1,92.0,9.0,9,0
+Stochastic,Q-Learning,135,1135,1,91.0,10.0,10,0
+Stochastic,Q-Learning,136,1136,1,90.0,11.0,11,0
+Stochastic,Q-Learning,137,1137,1,91.0,10.0,10,0
+Stochastic,Q-Learning,138,1138,1,44.0,57.0,15,2
+Stochastic,Q-Learning,139,1139,1,35.0,66.0,16,2
+Stochastic,Q-Learning,140,1140,1,92.0,9.0,9,0
+Stochastic,Q-Learning,141,1141,1,91.0,10.0,10,0
+Stochastic,Q-Learning,142,1142,1,93.0,8.0,8,0
+Stochastic,Q-Learning,143,1143,1,92.0,9.0,9,0
+Stochastic,Q-Learning,144,1144,1,68.0,33.0,14,1
+Stochastic,Q-Learning,145,1145,1,92.0,9.0,9,0
+Stochastic,Q-Learning,146,1146,1,91.0,10.0,10,0
+Stochastic,Q-Learning,147,1147,1,93.0,8.0,8,0
+Stochastic,Q-Learning,148,1148,1,85.0,16.0,12,0
+Stochastic,Q-Learning,149,1149,1,88.0,13.0,13,0
+Stochastic,Q-Learning,150,1150,1,66.0,35.0,12,1
+Stochastic,Q-Learning,151,1151,1,92.0,9.0,9,0
+Stochastic,Q-Learning,152,1152,1,93.0,8.0,8,0
+Stochastic,Q-Learning,153,1153,1,86.0,15.0,15,0
+Stochastic,Q-Learning,154,1154,1,71.0,30.0,11,1
+Stochastic,Q-Learning,155,1155,1,79.0,22.0,14,0
+Stochastic,Q-Learning,156,1156,1,90.0,11.0,11,0
+Stochastic,Q-Learning,157,1157,1,71.0,30.0,11,1
+Stochastic,Q-Learning,158,1158,1,69.0,32.0,13,1
+Stochastic,Q-Learning,159,1159,1,91.0,10.0,10,0
+Stochastic,Q-Learning,160,1160,1,91.0,10.0,10,0
+Stochastic,Q-Learning,161,1161,1,88.0,13.0,13,0
+Stochastic,Q-Learning,162,1162,1,91.0,10.0,10,0
+Stochastic,Q-Learning,163,1163,1,90.0,11.0,11,0
+Stochastic,Q-Learning,164,1164,1,90.0,11.0,11,0
+Stochastic,Q-Learning,165,1165,1,89.0,12.0,8,0
+Stochastic,Q-Learning,166,1166,1,73.0,28.0,9,1
+Stochastic,Q-Learning,167,1167,1,70.0,31.0,12,1
+Stochastic,Q-Learning,168,1168,1,64.0,37.0,18,1
+Stochastic,Q-Learning,169,1169,1,89.0,12.0,12,0
+Stochastic,Q-Learning,170,1170,1,91.0,10.0,10,0
+Stochastic,Q-Learning,171,1171,1,91.0,10.0,10,0
+Stochastic,Q-Learning,172,1172,1,92.0,9.0,9,0
+Stochastic,Q-Learning,173,1173,1,91.0,10.0,10,0
+Stochastic,Q-Learning,174,1174,1,93.0,8.0,8,0
+Stochastic,Q-Learning,175,1175,1,92.0,9.0,9,0
+Stochastic,Q-Learning,176,1176,1,92.0,9.0,9,0
+Stochastic,Q-Learning,177,1177,1,93.0,8.0,8,0
+Stochastic,Q-Learning,178,1178,1,89.0,12.0,8,0
+Stochastic,Q-Learning,179,1179,1,93.0,8.0,8,0
+Stochastic,Q-Learning,180,1180,1,68.0,33.0,14,1
+Stochastic,Q-Learning,181,1181,1,93.0,8.0,8,0
+Stochastic,Q-Learning,182,1182,1,60.0,41.0,14,1
+Stochastic,Q-Learning,183,1183,1,93.0,8.0,8,0
+Stochastic,Q-Learning,184,1184,1,64.0,37.0,14,1
+Stochastic,Q-Learning,185,1185,1,92.0,9.0,9,0
+Stochastic,Q-Learning,186,1186,1,91.0,10.0,10,0
+Stochastic,Q-Learning,187,1187,1,68.0,33.0,14,1
+Stochastic,Q-Learning,188,1188,1,91.0,10.0,10,0
+Stochastic,Q-Learning,189,1189,1,90.0,11.0,11,0
+Stochastic,Q-Learning,190,1190,1,93.0,8.0,8,0
+Stochastic,Q-Learning,191,1191,1,92.0,9.0,9,0
+Stochastic,Q-Learning,192,1192,1,64.0,37.0,14,1
+Stochastic,Q-Learning,193,1193,1,93.0,8.0,8,0
+Stochastic,Q-Learning,194,1194,1,89.0,12.0,8,0
+Stochastic,Q-Learning,195,1195,1,39.0,62.0,16,2
+Stochastic,Q-Learning,196,1196,1,90.0,11.0,11,0
+Stochastic,Q-Learning,197,1197,1,92.0,9.0,9,0
+Stochastic,Q-Learning,198,1198,1,92.0,9.0,9,0
+Stochastic,Q-Learning,199,1199,1,88.0,13.0,9,0
+Stochastic,SARSA,0,1000,1,93.0,8.0,8,0
+Stochastic,SARSA,1,1001,1,92.0,9.0,9,0
+Stochastic,SARSA,2,1002,1,93.0,8.0,8,0
+Stochastic,SARSA,3,1003,1,93.0,8.0,8,0
+Stochastic,SARSA,4,1004,1,71.0,30.0,11,1
+Stochastic,SARSA,5,1005,1,72.0,29.0,10,1
+Stochastic,SARSA,6,1006,1,93.0,8.0,8,0
+Stochastic,SARSA,7,1007,1,89.0,12.0,12,0
+Stochastic,SARSA,8,1008,1,67.0,34.0,11,1
+Stochastic,SARSA,9,1009,1,91.0,10.0,10,0
+Stochastic,SARSA,10,1010,1,68.0,33.0,10,1
+Stochastic,SARSA,11,1011,1,91.0,10.0,10,0
+Stochastic,SARSA,12,1012,1,91.0,10.0,10,0
+Stochastic,SARSA,13,1013,1,93.0,8.0,8,0
+Stochastic,SARSA,14,1014,1,89.0,12.0,12,0
+Stochastic,SARSA,15,1015,1,93.0,8.0,8,0
+Stochastic,SARSA,16,1016,1,92.0,9.0,9,0
+Stochastic,SARSA,17,1017,1,90.0,11.0,11,0
+Stochastic,SARSA,18,1018,1,89.0,12.0,12,0
+Stochastic,SARSA,19,1019,1,92.0,9.0,9,0
+Stochastic,SARSA,20,1020,1,93.0,8.0,8,0
+Stochastic,SARSA,21,1021,1,88.0,13.0,9,0
+Stochastic,SARSA,22,1022,1,92.0,9.0,9,0
+Stochastic,SARSA,23,1023,1,89.0,12.0,12,0
+Stochastic,SARSA,24,1024,1,47.0,54.0,16,2
+Stochastic,SARSA,25,1025,1,92.0,9.0,9,0
+Stochastic,SARSA,26,1026,1,93.0,8.0,8,0
+Stochastic,SARSA,27,1027,1,90.0,11.0,11,0
+Stochastic,SARSA,28,1028,1,90.0,11.0,11,0
+Stochastic,SARSA,29,1029,1,88.0,13.0,13,0
+Stochastic,SARSA,30,1030,1,87.0,14.0,10,0
+Stochastic,SARSA,31,1031,1,91.0,10.0,10,0
+Stochastic,SARSA,32,1032,1,91.0,10.0,10,0
+Stochastic,SARSA,33,1033,1,88.0,13.0,13,0
+Stochastic,SARSA,34,1034,1,87.0,14.0,10,0
+Stochastic,SARSA,35,1035,1,72.0,29.0,10,1
+Stochastic,SARSA,36,1036,1,92.0,9.0,9,0
+Stochastic,SARSA,37,1037,1,67.0,34.0,15,1
+Stochastic,SARSA,38,1038,1,91.0,10.0,10,0
+Stochastic,SARSA,39,1039,1,90.0,11.0,11,0
+Stochastic,SARSA,40,1040,1,89.0,12.0,12,0
+Stochastic,SARSA,41,1041,1,88.0,13.0,13,0
+Stochastic,SARSA,42,1042,1,93.0,8.0,8,0
+Stochastic,SARSA,43,1043,1,90.0,11.0,11,0
+Stochastic,SARSA,44,1044,1,88.0,13.0,9,0
+Stochastic,SARSA,45,1045,1,92.0,9.0,9,0
+Stochastic,SARSA,46,1046,1,88.0,13.0,13,0
+Stochastic,SARSA,47,1047,1,93.0,8.0,8,0
+Stochastic,SARSA,48,1048,1,89.0,12.0,8,0
+Stochastic,SARSA,49,1049,1,92.0,9.0,9,0
+Stochastic,SARSA,50,1050,1,88.0,13.0,9,0
+Stochastic,SARSA,51,1051,1,91.0,10.0,10,0
+Stochastic,SARSA,52,1052,1,72.0,29.0,10,1
+Stochastic,SARSA,53,1053,1,87.0,14.0,14,0
+Stochastic,SARSA,54,1054,1,71.0,30.0,11,1
+Stochastic,SARSA,55,1055,1,93.0,8.0,8,0
+Stochastic,SARSA,56,1056,1,92.0,9.0,9,0
+Stochastic,SARSA,57,1057,1,92.0,9.0,9,0
+Stochastic,SARSA,58,1058,1,72.0,29.0,10,1
+Stochastic,SARSA,59,1059,1,92.0,9.0,9,0
+Stochastic,SARSA,60,1060,1,87.0,14.0,14,0
+Stochastic,SARSA,61,1061,1,93.0,8.0,8,0
+Stochastic,SARSA,62,1062,1,91.0,10.0,10,0
+Stochastic,SARSA,63,1063,1,66.0,35.0,16,1
+Stochastic,SARSA,64,1064,1,93.0,8.0,8,0
+Stochastic,SARSA,65,1065,1,68.0,33.0,14,1
+Stochastic,SARSA,66,1066,1,93.0,8.0,8,0
+Stochastic,SARSA,67,1067,1,87.0,14.0,14,0
+Stochastic,SARSA,68,1068,1,90.0,11.0,11,0
+Stochastic,SARSA,69,1069,1,89.0,12.0,12,0
+Stochastic,SARSA,70,1070,1,89.0,12.0,12,0
+Stochastic,SARSA,71,1071,1,59.0,42.0,15,1
+Stochastic,SARSA,72,1072,1,91.0,10.0,10,0
+Stochastic,SARSA,73,1073,1,92.0,9.0,9,0
+Stochastic,SARSA,74,1074,1,90.0,11.0,11,0
+Stochastic,SARSA,75,1075,1,92.0,9.0,9,0
+Stochastic,SARSA,76,1076,1,91.0,10.0,10,0
+Stochastic,SARSA,77,1077,1,69.0,32.0,13,1
+Stochastic,SARSA,78,1078,1,92.0,9.0,9,0
+Stochastic,SARSA,79,1079,1,69.0,32.0,13,1
+Stochastic,SARSA,80,1080,1,82.0,19.0,15,0
+Stochastic,SARSA,81,1081,1,71.0,30.0,11,1
+Stochastic,SARSA,82,1082,1,89.0,12.0,12,0
+Stochastic,SARSA,83,1083,1,92.0,9.0,9,0
+Stochastic,SARSA,84,1084,1,92.0,9.0,9,0
+Stochastic,SARSA,85,1085,1,90.0,11.0,11,0
+Stochastic,SARSA,86,1086,1,82.0,19.0,11,0
+Stochastic,SARSA,87,1087,1,71.0,30.0,11,1
+Stochastic,SARSA,88,1088,1,48.0,53.0,15,2
+Stochastic,SARSA,89,1089,1,87.0,14.0,14,0
+Stochastic,SARSA,90,1090,1,91.0,10.0,10,0
+Stochastic,SARSA,91,1091,1,90.0,11.0,11,0
+Stochastic,SARSA,92,1092,1,48.0,53.0,15,2
+Stochastic,SARSA,93,1093,1,70.0,31.0,12,1
+Stochastic,SARSA,94,1094,1,92.0,9.0,9,0
+Stochastic,SARSA,95,1095,1,92.0,9.0,9,0
+Stochastic,SARSA,96,1096,1,68.0,33.0,14,1
+Stochastic,SARSA,97,1097,1,92.0,9.0,9,0
+Stochastic,SARSA,98,1098,1,66.0,35.0,12,1
+Stochastic,SARSA,99,1099,1,92.0,9.0,9,0
+Stochastic,SARSA,100,1100,1,93.0,8.0,8,0
+Stochastic,SARSA,101,1101,1,87.0,14.0,14,0
+Stochastic,SARSA,102,1102,1,91.0,10.0,10,0
+Stochastic,SARSA,103,1103,1,67.0,34.0,15,1
+Stochastic,SARSA,104,1104,1,92.0,9.0,9,0
+Stochastic,SARSA,105,1105,1,93.0,8.0,8,0
+Stochastic,SARSA,106,1106,1,83.0,18.0,18,0
+Stochastic,SARSA,107,1107,1,68.0,33.0,14,1
+Stochastic,SARSA,108,1108,1,93.0,8.0,8,0
+Stochastic,SARSA,109,1109,1,91.0,10.0,10,0
+Stochastic,SARSA,110,1110,1,92.0,9.0,9,0
+Stochastic,SARSA,111,1111,1,92.0,9.0,9,0
+Stochastic,SARSA,112,1112,1,90.0,11.0,11,0
+Stochastic,SARSA,113,1113,1,91.0,10.0,10,0
+Stochastic,SARSA,114,1114,1,93.0,8.0,8,0
+Stochastic,SARSA,115,1115,1,91.0,10.0,10,0
+Stochastic,SARSA,116,1116,1,64.0,37.0,14,1
+Stochastic,SARSA,117,1117,1,93.0,8.0,8,0
+Stochastic,SARSA,118,1118,1,92.0,9.0,9,0
+Stochastic,SARSA,119,1119,1,86.0,15.0,11,0
+Stochastic,SARSA,120,1120,1,92.0,9.0,9,0
+Stochastic,SARSA,121,1121,1,68.0,33.0,10,1
+Stochastic,SARSA,122,1122,1,90.0,11.0,11,0
+Stochastic,SARSA,123,1123,1,93.0,8.0,8,0
+Stochastic,SARSA,124,1124,1,93.0,8.0,8,0
+Stochastic,SARSA,125,1125,1,89.0,12.0,12,0
+Stochastic,SARSA,126,1126,1,93.0,8.0,8,0
+Stochastic,SARSA,127,1127,1,92.0,9.0,9,0
+Stochastic,SARSA,128,1128,1,92.0,9.0,9,0
+Stochastic,SARSA,129,1129,1,89.0,12.0,12,0
+Stochastic,SARSA,130,1130,1,91.0,10.0,10,0
+Stochastic,SARSA,131,1131,1,90.0,11.0,11,0
+Stochastic,SARSA,132,1132,1,74.0,27.0,8,1
+Stochastic,SARSA,133,1133,1,44.0,57.0,19,2
+Stochastic,SARSA,134,1134,1,92.0,9.0,9,0
+Stochastic,SARSA,135,1135,1,91.0,10.0,10,0
+Stochastic,SARSA,136,1136,1,90.0,11.0,11,0
+Stochastic,SARSA,137,1137,1,91.0,10.0,10,0
+Stochastic,SARSA,138,1138,1,48.0,53.0,15,2
+Stochastic,SARSA,139,1139,1,39.0,62.0,16,2
+Stochastic,SARSA,140,1140,1,92.0,9.0,9,0
+Stochastic,SARSA,141,1141,1,91.0,10.0,10,0
+Stochastic,SARSA,142,1142,1,93.0,8.0,8,0
+Stochastic,SARSA,143,1143,1,92.0,9.0,9,0
+Stochastic,SARSA,144,1144,1,68.0,33.0,14,1
+Stochastic,SARSA,145,1145,1,92.0,9.0,9,0
+Stochastic,SARSA,146,1146,1,91.0,10.0,10,0
+Stochastic,SARSA,147,1147,1,93.0,8.0,8,0
+Stochastic,SARSA,148,1148,1,85.0,16.0,12,0
+Stochastic,SARSA,149,1149,1,88.0,13.0,13,0
+Stochastic,SARSA,150,1150,1,66.0,35.0,12,1
+Stochastic,SARSA,151,1151,1,92.0,9.0,9,0
+Stochastic,SARSA,152,1152,1,93.0,8.0,8,0
+Stochastic,SARSA,153,1153,1,86.0,15.0,15,0
+Stochastic,SARSA,154,1154,1,71.0,30.0,11,1
+Stochastic,SARSA,155,1155,1,79.0,22.0,14,0
+Stochastic,SARSA,156,1156,1,90.0,11.0,11,0
+Stochastic,SARSA,157,1157,1,71.0,30.0,11,1
+Stochastic,SARSA,158,1158,1,69.0,32.0,13,1
+Stochastic,SARSA,159,1159,1,91.0,10.0,10,0
+Stochastic,SARSA,160,1160,1,91.0,10.0,10,0
+Stochastic,SARSA,161,1161,1,88.0,13.0,13,0
+Stochastic,SARSA,162,1162,1,91.0,10.0,10,0
+Stochastic,SARSA,163,1163,1,90.0,11.0,11,0
+Stochastic,SARSA,164,1164,1,90.0,11.0,11,0
+Stochastic,SARSA,165,1165,1,89.0,12.0,8,0
+Stochastic,SARSA,166,1166,1,73.0,28.0,9,1
+Stochastic,SARSA,167,1167,1,70.0,31.0,12,1
+Stochastic,SARSA,168,1168,1,64.0,37.0,18,1
+Stochastic,SARSA,169,1169,1,89.0,12.0,12,0
+Stochastic,SARSA,170,1170,1,91.0,10.0,10,0
+Stochastic,SARSA,171,1171,1,91.0,10.0,10,0
+Stochastic,SARSA,172,1172,1,92.0,9.0,9,0
+Stochastic,SARSA,173,1173,1,91.0,10.0,10,0
+Stochastic,SARSA,174,1174,1,93.0,8.0,8,0
+Stochastic,SARSA,175,1175,1,92.0,9.0,9,0
+Stochastic,SARSA,176,1176,1,92.0,9.0,9,0
+Stochastic,SARSA,177,1177,1,93.0,8.0,8,0
+Stochastic,SARSA,178,1178,1,89.0,12.0,8,0
+Stochastic,SARSA,179,1179,1,93.0,8.0,8,0
+Stochastic,SARSA,180,1180,1,68.0,33.0,14,1
+Stochastic,SARSA,181,1181,1,93.0,8.0,8,0
+Stochastic,SARSA,182,1182,1,68.0,33.0,14,1
+Stochastic,SARSA,183,1183,1,93.0,8.0,8,0
+Stochastic,SARSA,184,1184,1,64.0,37.0,14,1
+Stochastic,SARSA,185,1185,1,92.0,9.0,9,0
+Stochastic,SARSA,186,1186,1,91.0,10.0,10,0
+Stochastic,SARSA,187,1187,1,68.0,33.0,14,1
+Stochastic,SARSA,188,1188,1,91.0,10.0,10,0
+Stochastic,SARSA,189,1189,1,90.0,11.0,11,0
+Stochastic,SARSA,190,1190,1,93.0,8.0,8,0
+Stochastic,SARSA,191,1191,1,92.0,9.0,9,0
+Stochastic,SARSA,192,1192,1,68.0,33.0,14,1
+Stochastic,SARSA,193,1193,1,93.0,8.0,8,0
+Stochastic,SARSA,194,1194,1,89.0,12.0,8,0
+Stochastic,SARSA,195,1195,1,47.0,54.0,16,2
+Stochastic,SARSA,196,1196,1,90.0,11.0,11,0
+Stochastic,SARSA,197,1197,1,92.0,9.0,9,0
+Stochastic,SARSA,198,1198,1,92.0,9.0,9,0
+Stochastic,SARSA,199,1199,1,88.0,13.0,9,0

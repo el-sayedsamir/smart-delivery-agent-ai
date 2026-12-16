@@ -1,0 +1,7 @@
+Scenario,Algorithm,Rollouts,Success Rate,Avg Reward,Reward Std,Avg Cost,Cost Std,Avg Steps,Steps Std,Avg Hazard Entries,Expanded Nodes (Search),MDP Iterations,MDP State Updates,RL Episodes,Planning Time (ms),Training Time (ms),Evaluation Time (ms)
+Deterministic,BFS,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,20.0,,,,0.08,,0.222
+Deterministic,UCS,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,16.0,,,,0.065,,0.286
+Deterministic,A*,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,9.0,,,,0.039,,0.244
+Deterministic,Value Iteration,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,,9.0,180.0,,1.764,,0.25
+Deterministic,Q-Learning,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,,,,2000.0,,1095.795,0.241
+Deterministic,SARSA,1,1.0,93.0,0.0,8.0,0.0,8.0,0.0,0.0,,,,2000.0,,1226.807,0.237

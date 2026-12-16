@@ -1,0 +1,7 @@
+Scenario,Algorithm,Rollouts,Success Rate,Avg Reward,Reward Std,Avg Cost,Cost Std,Avg Steps,Steps Std,Avg Hazard Entries,Expanded Nodes (Search),MDP Iterations,MDP State Updates,RL Episodes,Planning Time (ms),Training Time (ms),Evaluation Time (ms)
+Stochastic,BFS,200,0.165,-1.86,43.27,18.52,11.79,8.0,0.0,0.475,20.0,,,,0.08,,53.864
+Stochastic,UCS,200,0.165,-1.86,43.27,18.52,11.79,8.0,0.0,0.475,16.0,,,,0.065,,39.92
+Stochastic,A*,200,0.165,-1.86,43.27,18.52,11.79,8.0,0.0,0.475,9.0,,,,0.039,,36.121
+Stochastic,Value Iteration,200,1.0,84.99,11.6,16.01,11.6,10.61,2.34,0.255,,28.0,560.0,,6.606,,45.729
+Stochastic,Q-Learning,200,1.0,84.73,12.22,16.27,12.22,10.61,2.34,0.255,,,,2000.0,,1257.161,45.389
+Stochastic,SARSA,200,1.0,84.99,11.6,16.01,11.6,10.61,2.34,0.255,,,,2000.0,,1364.946,45.025
