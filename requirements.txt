@@ -2,4 +2,4 @@ numpy
 pandas
 matplotlib
 pytest
-streamlit
+streamlitplotly
